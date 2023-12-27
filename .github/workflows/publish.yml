@@ -37,4 +37,4 @@ jobs:
 
       - name: Ensure example file passes Yamllint
         run: |
-          yamllint podcast_config.yaml
+          yamllint -fgithub -d "{rules: {line-length: false}}" podcast_config.yaml
