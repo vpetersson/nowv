@@ -1,5 +1,5 @@
 ---
-name: Publish hourly
+name: Publish nightly
 
 on:
   schedule:
