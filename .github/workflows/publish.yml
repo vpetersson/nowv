@@ -45,8 +45,8 @@ jobs:
 
       - name: Validate output with xq
         run: |
-          wget https://github.com/sibprogrammer/xq/releases/download/v1.2.3/xq_1.2.3_linux_amd64.tar.gz
-          tar xvfz xq_1.2.3_linux_amd64.tar.gz
+          wget -q https://github.com/sibprogrammer/xq/releases/download/v1.2.3/xq_1.2.3_linux_amd64.tar.gz
+          tar xfz xq_1.2.3_linux_amd64.tar.gz
           cat podcast-rss-generator/podcast_feed.xml | ./xq
 
   deploy:
@@ -56,7 +56,7 @@ jobs:
     steps:
       - name: Install mc
         run: |
-          wget https://dl.min.io/client/mc/release/linux-amd64/mc
+          wget -q https://dl.min.io/client/mc/release/linux-amd64/mc
           chmod +x mc
 
       - name: Set up mc
@@ -66,5 +66,5 @@ jobs:
           R2_KEY_SECRET: ${{ secrets.R2_KEY_SECRET }}
         run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
 
-      #- name: Copy file
-      #  run: mc cp podcast-rss-generator/podcast_feed.xml  r2-nowv/nerdingoutwithviktor-storage/
+      - name: Copy file
+        run: mc cp podcast-rss-generator/podcast_feed.xml  r2-nowv/nerdingoutwithviktor-storage/
