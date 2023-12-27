@@ -1,2 +1,1 @@
-# nowv
-Nerding Out With Viktor podcast directory
+# Generator for Nerding Out With Viktor RSS feed

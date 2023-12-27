@@ -1,0 +1,138 @@
+---
+metadata:
+  title: Nerding Out With Viktor
+  description: |
+    Welcome to Nerding Out With Viktor, a podcast at the intersection of tech innovation and entrepreneurial expertise! Hosted by Viktor, a proud nerd and seasoned entrepreneur, this show is a deep dive into the exciting world of technology. Viktor started his entrepreneurial journey during his time in Silicon Valley with YippieMove, a groundbreaking email migration service, and continued with the creation of Blotter, a highly successful macOS productivity app.
+
+    A vanguard in remote work, Viktor has been skillfully managing remote teams for over a decade, demonstrating visionary leadership ahead of its wider adoption. His career is marked by a consistent knack for identifying and leveraging untapped tech opportunities.
+
+    Screenly, a venture Viktor bootstrapped, stands at the pinnacle of his achievements. It's the world's first developer-friendly digital signage solution, and its flagship product now powers over 10,000 screens globally. In addition, Viktor's innovative streak led to the development of Anthias, a leading open-source digital signage solution, underscoring his role as an industry innovator.
+
+    In Nerding Out With Viktor, listeners are treated to rich discussions with tech experts in areas such as AI, software development, cybersecurity, and hardware advancements. Viktor's unique experiences, honed in Silicon Valley and through his entrepreneurial ventures, provide a compelling backdrop for these insightful conversations, making complex tech topics accessible and engaging.
+
+    Perfect for tech enthusiasts, budding entrepreneurs, or anyone curious about the tech landscape's future, "Nerding Out with Viktor" is the ultimate podcast for insightful, thought-provoking discussions. Join Viktor as he delves into conversations with the minds shaping our technological world.
+
+    Subscribe to Nerding Out With Viktor and join a community where deep nerdiness and entrepreneurial insight blend in exciting dialogues.
+  language: en-us
+  link: https://blog.viktorpetersson.com/nerding-out-with-viktor/
+  itunes_image: https://podcast.nerdingoutwithviktor.com/logo.jpg
+  itunes_category: Technology
+  itunes_explicit: false
+  itunes_author: Viktor Petersson
+  itunes_email: self@vpetersson.com
+
+episodes:
+  - title: "Welcome to 'Nerding Out With Viktor' - Episode 1 - Premieres January 1, 2024"
+    description: |
+      About This Episode:
+      Join me, Viktor, a serial entrepreneur and a proud nerd, as we launch our very first episode of 'Nerding Out with Viktor'. In today's episode, we're setting the stage for what's to come in this exciting new series. Every fortnight, we'll explore the multifaceted world of technology, bringing you insightful discussions and expert opinions.
+
+      What We Cover:
+      - AI/ML
+      - DevSecOps, DevOps, and Security
+      - Open Hardware
+      - The expansive universe of Open Source
+      - Special focus on the latest tech trends and innovations
+
+      Special Guest:
+      Every episode features a subject matter expert, offering their unique insights and deep knowledge. Stay tuned to find out who our first expert guest is!
+
+      For Whom?
+      This podcast is tailored for tech enthusiasts at all levels - from industry veterans to students and hobbyists with a passion for learning.
+
+      New Episodes:
+      Don't miss out! New episodes drop every fortnight. Make sure to subscribe and hit the notification bell to stay updated.
+    publication_date: "2023-12-23T10:00:00"
+    link: "https://podcast.nerdingoutwithviktor.com/S01E00.mp4"
+    episode: 1
+    season: 1
+    episode_type: "trailer"
+  - title: "Episode 1 - Nerding out about security with Andrew Martin from ControlPlane"
+    description: |
+       In the inaugural episode of "Nerding Out With Viktor," we delve into the intricate world of Cloud Native security with guest Andy Martin from ControlPlane. As a seasoned security engineer, Andy brings a wealth of experience in servicing regulated industries such as finance and government, providing unique insights into the field.
+
+        This episode covers a variety of engaging topics. We start with an introduction to Andy Martin and ControlPlane, where Andy discusses his journey in security engineering and the evolution of ControlPlane. The conversation then shifts to a review of the "Internet of Shit" conference talk, a memorable presentation given by Viktor and Andy, highlighting key insights and takeaways.
+
+        Penetration Testing is another critical topic we explore, understanding its concept and the role it plays in assessing both digital and physical security systems. The episode also navigates through the intricacies of Social Engineering Attacks, discussing various forms including phishing and more sophisticated strategies.
+
+        We delve into the ethics of hacking, examining the differences between Black Hat, White Hat, and Grey Hat hackers and their impact on cybersecurity. The debate of On-Prem vs. Cloud Security is also addressed, providing a critical analysis of the security aspects of both on-premise and cloud-based solutions.
+
+        Further, we examine the relevance and limitations of Compliance and Certifications in Cybersecurity, specifically focusing on certifications like SOC 2 and ISO 27001. The episode also introduces the Zero Trust Security Model, offering insights into its importance and implementation in modern cybersecurity practices.
+
+        A highlight of the episode is Andy conducting a practical Threat Modeling Exercise, showcasing real-time risk assessment strategies. Finally, we discuss Supply Chain Security and Software Bills of Materials (SBOMs), diving into the challenges and importance in software development.
+
+        This episode is a treasure trove of information for cybersecurity professionals, IT enthusiasts, and anyone interested in the latest trends and practices in digital security. Don’t forget to subscribe, like, and share for more insightful discussions on "Nerding Out With Viktor."
+    publication_date: "2024-01-01T00:00:00"
+    link: "https://podcast.nerdingoutwithviktor.com/S01E01.mp4"
+    episode: 1
+    season: 1
+    episode_type: "full"
+  - title: "Episode 2 - Nerding out about Prometheus and observability with Julius Volz,  PromLabs/Prometheus"
+    description: |
+      This episode of Nerding Out With Viktor features an in-depth interview with Julius Volz, the co-founder of Prometheus and founder of PromLab. The discussion delves into the origins and development of Prometheus, an open-source monitoring system that has become the standard for metrics-based systems monitoring. Julius recounts his journey, starting from his days at Google, where he worked with Borgmon, to co-creating Prometheus to address the shortcomings in existing open-source monitoring systems.
+
+      Julius explains the technical aspects of Prometheus, including its dimensional data model, query language (PromQL), and how it handles time series data. Julius also addresses common mistakes new users make, particularly around metric design and the issue of "cardinality bombs". The conversation shifts to best practices in server monitoring, the role of Prometheus' alert manager, and the challenges of long-term data storage, highlighting solutions like Cortex and Thanos.
+
+      Further, the interview covers the simplicity and flexibility of writing Prometheus exporters, even with minimal coding knowledge. Julius shares unique use cases of Prometheus, from monitoring wind power parks to shipping vessels and German train systems. He gives a live demonstration of PromQL, explaining functions like 'rate', 'irate', and 'increase', and their applications in real-world scenarios.
+
+      The discussion then turns to future trends in observability, touching upon the role of eBPF in Prometheus, the integration with OpenTelemetry, and the evolution of the OpenMetrics project. Julius also talks about his current focus on providing Prometheus training through PromLabs, offering both live and self-paced courses.
+
+      The episode is packed with technical insights, practical advice, and a comprehensive overview of Prometheus's role in the evolving landscape of systems monitoring and observability.
+    publication_date: "2024-01-15T00:00:00"
+    link: "https://podcast.nerdingoutwithviktor.com/S01E02.mp4"
+    episode: 2
+    season: 1
+    episode_type: "full"
+
+  - title: "Episode 3 - Nerding out about Nix and NixOS with Jon Seager, Canonical"
+    description: |
+      In this electrifying episode of "Nerding Out with Viktor," join us as we plunge into the dynamic world of Nix with Jon from Canonical. As the VP of Enterprise Engineering, Jon brings a treasure trove of experience, from his early days with Arch Linux to mastering Canonical's innovative automation tools like JuJu and charms.
+
+      The conversation shifts gears to the fascinating realm of Nix, where Jon unveils its prowess as both a functional programming language and a robust package manager. He zooms in on Nix's superpower for creating unparalleled reproducibility across systems, a groundbreaking feature in the software landscape.
+
+      Viktor and Jon then navigate the intricacies of NixOS, revealing its immutable elegance and how it revolutionizes system configuration with the Nix package manager and module system. Witness Jon's home setup, a tech enthusiast's paradise, showcasing the seamless integration of NixOS with TailScale for an impenetrable zero-trust environment, all effortlessly maintained thanks to Nix's declarative genius.
+
+      Gear up for a riveting journey into Nix, a tool that's reshaping software development and system management. Jon also shares a curated list of resources for those ready to dive into the Nix universe:
+
+      1. [Zero to Nix](https://zero-to-nix.com/) - Your portal to the Nix world.
+      2. [Determinate Systems Nix Installer](https://github.com/DeterminateSystems/nix-installer) - The ultimate tool for Nix setup.
+      3. [Jon's NixOS Config](https://github.com/jnsgruk/nixos-config) - A glimpse into a Nix expert's configuration.
+      4. [Jon's Crafts Flake](https://github.com/jnsgruk/crafts-flake) - A treasure trove for Nix packaging.
+      5. [Wil T Nix Guides](https://nixos.wiki/wiki/Wil_T_Nix_Guides) - Comprehensive guides to mastering Nix.
+      6. [Jon's Libations](https://github.com/jnsgruk/libations) - A creative blend of Nix and mixology.
+
+      This episode is an unmissable treat for tech aficionados seeking to harness the future of system management and software development. Dive in with Viktor and Jon for an exhilarating exploration into the heart of Nix!
+    publication_date: "2024-01-29T00:00:00"
+    link: "https://podcast.nerdingoutwithviktor.com/S01E03.mp4"
+    episode: 3
+    season: 1
+    episode_type: "full"
+
+  - title: "Episode 4 - Exploring the C2PA Standard with Dom Guinard from Digimarc"
+    description: |
+      Join Viktor in this exciting episode of "Nerding Out with Viktor" featuring Dom Guinard from DigiMarc. Dive into the intricate world of digital content standards and the burgeoning impact of generative AI.
+
+      Episode Highlights:
+      * Dom's journey from conceptualizing the Web of Things to spearheading innovation at Digimarc.
+      * Deep exploration of the C2PA (Coalition for Content Provenance and Authenticity) standard.
+      * Tackling dual digital content challenges: protecting creator rights and ensuring authenticity.
+      * The critical role of C2PA in the context of the US executive order on AI and digital content.
+      * Technical aspects of C2PA, including metadata, watermarking, and its integration with hardware.
+
+      What You'll Learn:
+      * The significance of standards in the digital era.
+      * C2PA's impact in fighting deepfakes and unauthorized content use.
+      * How C2PA fits into current technological ecosystems, enhancing content trust and integrity.
+
+      Useful Links:
+      * [C2PA Standard](https://c2pa.org)
+      * [Content Authenticity Initiative](https://contentauthenticity.org)
+      * [Digimarc's C2PA Chrome Extension](https://chromewebstore.google.com/detail/c2pa-content-credentials/mjkaocdlpjmphfkjndocehcdhbigaafp?hl=en&pli=1)
+
+      About Dom:
+      A visionary in IoT and digital standards, Dom's work at Digimarc and contributions to C2PA are shaping the future of digital content and authenticity.
+    publication_date: "2024-02-12T00:00:00"
+    link: "https://podcast.nerdingoutwithviktor.com/S01E04.mp4"
+    episode: 4
+    season: 1
+    episode_type: "full"
