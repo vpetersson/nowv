@@ -28,7 +28,6 @@ jobs:
           python -m pip install --upgrade pip
           pip install flake8
           pip install yamllint
-          apt install xq
 
       - name: Retrieve Podcast RSS Generator
         run: |
