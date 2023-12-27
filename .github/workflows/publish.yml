@@ -43,10 +43,11 @@ jobs:
           cd podcast-rss-generator
           python rss_generator.py
 
-      - name: Validate output
+      - name: Validate output with xq
         run: |
-          sudo apt-get update && sudo apt-get install xq
-          cat podcast-rss-generator/podcast_feed.xml | xq
+          wget https://github.com/sibprogrammer/xq/releases/download/v1.2.3/xq_1.2.3_linux_amd64.tar.gz
+          tar xvfz xq_1.2.3_linux_amd64.tar.gz
+          cat podcast-rss-generator/podcast_feed.xml | ./xq
 
   deploy:
     runs-on: ubuntu-latest
