@@ -136,3 +136,27 @@ episodes:
     episode: 4
     season: 1
     episode_type: "full"
+
+  - title: "Episode 5 - A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
+  - description: |
+     In this episode of "Nerding Out With Viktor," host Viktor interviews Chris Fabian, co-founder of Giga, a project aimed at connecting every school in the world to the internet. Chris's career at UNICEF and his focus on technology for global good set the stage for this initiative. Giga, started about four years ago, addresses the staggering statistic that approximately 70% of schools worldwide are disconnected from the internet.
+
+      Chris recounts his career journey, from establishing internet service providers in East Africa to innovating at UNICEF, where he helped initiate the first public sector crypto fund and a venture capital-like fund for technology solutions in emerging markets. These experiences revealed the critical need for internet access to support digital companies and led to the inception of Giga.
+
+      Giga's approach involves mapping schools using open-source machine learning and satellite imagery, revealing significant gaps in existing government data. This mapping process, covering about 2.1 million schools to date, is critical for understanding the scope of the internet connectivity challenge.
+
+      The project also involves determining the real-time internet connectivity of schools, employing a variety of techniques from government data to software probes in schools. This data helps in making informed decisions and advocating for better connectivity solutions.
+
+      Chris discusses the economic and educational impact of school connectivity, citing a report indicating that increasing school connectivity can significantly boost schooling years and GDP per capita. He emphasizes the importance of blockchain technology in Giga's approach, envisioning schools as nodes in a decentralized network that can facilitate not only educational but also financial services.
+
+      The conversation also touches on various technological aspects of connectivity, including the role of different technologies like fiber, radio, and satellites, regulatory challenges, and the potential of open-source solutions in breaking monopolistic behaviors in the telecom industry.
+
+      Chris expresses concerns over initiatives like Facebook's Internet.org, which create walled gardens rather than offering true internet access, and stresses the importance of open access and fair pricing in internet provision.
+
+      The interview concludes with Chris reflecting on the evolution of the internet from its early days to its current state, its potential dangers, especially for young users, and the shift towards mobile devices as the primary form of internet access. He reiterates the importance of data, open-source solutions, and regulatory support in ensuring equitable and widespread internet access through initiatives like Giga.
+
+    publication_date: "2024-02-26T00:00:00"
+    link: "https://podcast.nerdingoutwithviktor.com/S01E05.mp4"
+    episode: 5
+    season: 1
+    episode_type: "full"
