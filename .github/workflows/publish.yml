@@ -67,4 +67,4 @@ jobs:
         run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
 
       - name: Copy file
-        run: mc cp podcast-rss-generator/podcast_feed.xml  r2-nowv/nerdingoutwithviktor-storage/
+        run: ./mc cp podcast-rss-generator/podcast_feed.xml  r2-nowv/nerdingoutwithviktor-storage/
