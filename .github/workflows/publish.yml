@@ -4,12 +4,12 @@ name: Publish hourly
 on:
   schedule:
     - cron: "0 0 * * *"
-    push:
-      branches:
-        - master
-    pull_request:
-      branches:
-        - master
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
 jobs:
   build:
 
