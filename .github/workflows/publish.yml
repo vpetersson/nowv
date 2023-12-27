@@ -45,7 +45,7 @@ jobs:
 
       - name: Validate output
         run: |
-          apt-get update && apt-get install xq
+          sudo apt-get update && sudo apt-get install xq
           cat podcast-rss-generator/podcast_feed.xml | xq
 
   deploy:
@@ -63,7 +63,7 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_KEY_ID: ${{ secrets.R2_KEY_ID }}
           R2_KEY_SECRET: ${{ secrets.R2_KEY_SECRET }}
-        run: ./mc alias set r2-nowv $R2_ENDPOINT $R2_KEY_ID $R2_KEY_SECRET
+        run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
 
       #- name: Copy file
       #  run: mc cp podcast-rss-generator/podcast_feed.xml  r2-nowv/nerdingoutwithviktor-storage/
