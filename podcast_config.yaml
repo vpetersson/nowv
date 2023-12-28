@@ -67,7 +67,7 @@ episodes:
     episode: 1
     season: 1
     episode_type: "full"
-  - title: "Episode 2 - Nerding out about Prometheus and observability with Julius Volz,  PromLabs/Prometheus"
+  - title: "Episode 2 - Nerding out about Prometheus and observability with Julius Volz, PromLabs/Prometheus"
     description: |
       This episode of Nerding Out With Viktor features an in-depth interview with Julius Volz, the co-founder of Prometheus and founder of PromLab. The discussion delves into the origins and development of Prometheus, an open-source monitoring system that has become the standard for metrics-based systems monitoring. Julius recounts his journey, starting from his days at Google, where he worked with Borgmon, to co-creating Prometheus to address the shortcomings in existing open-source monitoring systems.
 
@@ -138,7 +138,7 @@ episodes:
     episode_type: "full"
 
   - title: "Episode 5 - A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
-  - description: |
+    description: |
      In this episode of "Nerding Out With Viktor," host Viktor interviews Chris Fabian, co-founder of Giga, a project aimed at connecting every school in the world to the internet. Chris's career at UNICEF and his focus on technology for global good set the stage for this initiative. Giga, started about four years ago, addresses the staggering statistic that approximately 70% of schools worldwide are disconnected from the internet.
 
       Chris recounts his career journey, from establishing internet service providers in East Africa to innovating at UNICEF, where he helped initiate the first public sector crypto fund and a venture capital-like fund for technology solutions in emerging markets. These experiences revealed the critical need for internet access to support digital companies and led to the inception of Giga.
@@ -154,7 +154,6 @@ episodes:
       Chris expresses concerns over initiatives like Facebook's Internet.org, which create walled gardens rather than offering true internet access, and stresses the importance of open access and fair pricing in internet provision.
 
       The interview concludes with Chris reflecting on the evolution of the internet from its early days to its current state, its potential dangers, especially for young users, and the shift towards mobile devices as the primary form of internet access. He reiterates the importance of data, open-source solutions, and regulatory support in ensuring equitable and widespread internet access through initiatives like Giga.
-
     publication_date: "2024-02-26T00:00:00"
     link: "https://podcast.nerdingoutwithviktor.com/S01E05.mp4"
     episode: 5
