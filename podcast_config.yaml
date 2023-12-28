@@ -27,20 +27,24 @@ episodes:
       About This Episode:
       Join me, Viktor, a serial entrepreneur and a proud nerd, as we launch our very first episode of 'Nerding Out with Viktor'. In today's episode, we're setting the stage for what's to come in this exciting new series. Every fortnight, we'll explore the multifaceted world of technology, bringing you insightful discussions and expert opinions.
 
-      What We Cover:
-      - AI/ML
-      - DevSecOps, DevOps, and Security
-      - Open Hardware
-      - The expansive universe of Open Source
-      - Special focus on the latest tech trends and innovations
+      What We Cover
 
-      Special Guest:
+      * AI/ML
+      * DevSecOps, DevOps, and Security
+      * Open Hardware
+      * The expansive universe of Open Source
+      * Special focus on the latest tech trends and innovations
+
+      Special Guest
+
       Every episode features a subject matter expert, offering their unique insights and deep knowledge. Stay tuned to find out who our first expert guest is!
 
       For Whom?
+
       This podcast is tailored for tech enthusiasts at all levels - from industry veterans to students and hobbyists with a passion for learning.
 
-      New Episodes:
+      New Episodes
+
       Don't miss out! New episodes drop every fortnight. Make sure to subscribe and hit the notification bell to stay updated.
     publication_date: "2023-12-23T10:00:00"
     link: "https://podcast.nerdingoutwithviktor.com/S01E00.mp4"
@@ -94,12 +98,12 @@ episodes:
 
       Gear up for a riveting journey into Nix, a tool that's reshaping software development and system management. Jon also shares a curated list of resources for those ready to dive into the Nix universe:
 
-      1. [Zero to Nix](https://zero-to-nix.com/) - Your portal to the Nix world.
-      2. [Determinate Systems Nix Installer](https://github.com/DeterminateSystems/nix-installer) - The ultimate tool for Nix setup.
-      3. [Jon's NixOS Config](https://github.com/jnsgruk/nixos-config) - A glimpse into a Nix expert's configuration.
-      4. [Jon's Crafts Flake](https://github.com/jnsgruk/crafts-flake) - A treasure trove for Nix packaging.
-      5. [Wil T Nix Guides](https://nixos.wiki/wiki/Wil_T_Nix_Guides) - Comprehensive guides to mastering Nix.
-      6. [Jon's Libations](https://github.com/jnsgruk/libations) - A creative blend of Nix and mixology.
+      * [Zero to Nix](https://zero-to-nix.com/) - Your portal to the Nix world.
+      * [Determinate Systems Nix Installer](https://github.com/DeterminateSystems/nix-installer) - The ultimate tool for Nix setup.
+      * [Jon's NixOS Config](https://github.com/jnsgruk/nixos-config) - A glimpse into a Nix expert's configuration.
+      * [Jon's Crafts Flake](https://github.com/jnsgruk/crafts-flake) - A treasure trove for Nix packaging.
+      * [Wil T Nix Guides](https://nixos.wiki/wiki/Wil_T_Nix_Guides) - Comprehensive guides to mastering Nix.
+      * [Jon's Libations](https://github.com/jnsgruk/libations) - A creative blend of Nix and mixology.
 
       This episode is an unmissable treat for tech aficionados seeking to harness the future of system management and software development. Dive in with Viktor and Jon for an exhilarating exploration into the heart of Nix!
     publication_date: "2024-01-29T00:00:00"
@@ -112,24 +116,28 @@ episodes:
     description: |
       Join Viktor in this exciting episode of "Nerding Out with Viktor" featuring Dom Guinard from DigiMarc. Dive into the intricate world of digital content standards and the burgeoning impact of generative AI.
 
-      Episode Highlights:
+      Episode Highlights
+
       * Dom's journey from conceptualizing the Web of Things to spearheading innovation at Digimarc.
       * Deep exploration of the C2PA (Coalition for Content Provenance and Authenticity) standard.
       * Tackling dual digital content challenges: protecting creator rights and ensuring authenticity.
       * The critical role of C2PA in the context of the US executive order on AI and digital content.
       * Technical aspects of C2PA, including metadata, watermarking, and its integration with hardware.
 
-      What You'll Learn:
+      What You'll Learn
+
       * The significance of standards in the digital era.
       * C2PA's impact in fighting deepfakes and unauthorized content use.
       * How C2PA fits into current technological ecosystems, enhancing content trust and integrity.
 
-      Useful Links:
+      Useful Links
+
       * [C2PA Standard](https://c2pa.org)
       * [Content Authenticity Initiative](https://contentauthenticity.org)
       * [Digimarc's C2PA Chrome Extension](https://chromewebstore.google.com/detail/c2pa-content-credentials/mjkaocdlpjmphfkjndocehcdhbigaafp?hl=en&pli=1)
 
-      About Dom:
+      About Dom
+
       A visionary in IoT and digital standards, Dom's work at Digimarc and contributions to C2PA are shaping the future of digital content and authenticity.
     publication_date: "2024-02-12T00:00:00"
     link: "https://podcast.nerdingoutwithviktor.com/S01E04.mp4"
