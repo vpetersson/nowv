@@ -48,7 +48,7 @@ episodes:
 
       Don't miss out! New episodes drop every fortnight. Make sure to subscribe and hit the notification bell to stay updated.
     publication_date: "2023-12-23T10:00:00"
-    link: "https://podcast.nerdingoutwithviktor.com/S01E00.mp4"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E00.mp4"
     episode: 1
     season: 1
     episode_type: "trailer"
@@ -68,7 +68,7 @@ episodes:
 
         This episode is a treasure trove of information for cybersecurity professionals, IT enthusiasts, and anyone interested in the latest trends and practices in digital security. Don’t forget to subscribe, like, and share for more insightful discussions on "Nerding Out With Viktor."
     publication_date: "2024-01-01T00:00:00"
-    link: "https://podcast.nerdingoutwithviktor.com/S01E01.mp4"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E01.mp4"
     episode: 1
     season: 1
     episode_type: "full"
@@ -84,7 +84,7 @@ episodes:
 
       The episode is packed with technical insights, practical advice, and a comprehensive overview of Prometheus's role in the evolving landscape of systems monitoring and observability.
     publication_date: "2024-01-15T00:00:00"
-    link: "https://podcast.nerdingoutwithviktor.com/S01E02.mp4"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E02.mp4"
     episode: 2
     season: 1
     episode_type: "full"
@@ -108,7 +108,7 @@ episodes:
 
       This episode is an unmissable treat for tech aficionados seeking to harness the future of system management and software development. Dive in with Viktor and Jon for an exhilarating exploration into the heart of Nix!
     publication_date: "2024-01-29T00:00:00"
-    link: "https://podcast.nerdingoutwithviktor.com/S01E03.mp4"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E03.mp4"
     episode: 3
     season: 1
     episode_type: "full"
@@ -141,7 +141,7 @@ episodes:
 
       A visionary in IoT and digital standards, Dom's work at Digimarc and contributions to C2PA are shaping the future of digital content and authenticity.
     publication_date: "2024-02-12T00:00:00"
-    link: "https://podcast.nerdingoutwithviktor.com/S01E04.mp4"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E04.mp4"
     episode: 4
     season: 1
     episode_type: "full"
@@ -164,7 +164,7 @@ episodes:
 
       The interview concludes with Chris reflecting on the evolution of the internet from its early days to its current state, its potential dangers, especially for young users, and the shift towards mobile devices as the primary form of internet access. He reiterates the importance of data, open-source solutions, and regulatory support in ensuring equitable and widespread internet access through initiatives like Giga.
     publication_date: "2024-02-26T00:00:00"
-    link: "https://podcast.nerdingoutwithviktor.com/S01E05.mp4"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E05.mp4"
     episode: 5
     season: 1
     episode_type: "full"
