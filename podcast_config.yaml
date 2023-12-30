@@ -51,7 +51,7 @@ episodes:
     episode: 1
     season: 1
     episode_type: "trailer"
-  - title: "Episode 1 - Nerding out about security with Andrew Martin from ControlPlane"
+  - title: "Nerding out about security with Andrew Martin from ControlPlane"
     description: |
        In the inaugural episode of "Nerding Out With Viktor," we delve into the intricate world of Cloud Native security with guest Andy Martin from ControlPlane. As a seasoned security engineer, Andy brings a wealth of experience in servicing regulated industries such as finance and government, providing unique insights into the field.
 
@@ -71,7 +71,7 @@ episodes:
     episode: 1
     season: 1
     episode_type: "full"
-  - title: "Episode 2 - Nerding out about Prometheus and observability with Julius Volz, PromLabs/Prometheus"
+  - title: "Nerding out about Prometheus and observability with Julius Volz, PromLabs/Prometheus"
     description: |
       This episode of Nerding Out With Viktor features an in-depth interview with Julius Volz, the co-founder of Prometheus and founder of PromLab. The discussion delves into the origins and development of Prometheus, an open-source monitoring system that has become the standard for metrics-based systems monitoring. Julius recounts his journey, starting from his days at Google, where he worked with Borgmon, to co-creating Prometheus to address the shortcomings in existing open-source monitoring systems.
 
@@ -88,7 +88,7 @@ episodes:
     season: 1
     episode_type: "full"
 
-  - title: "Episode 3 - Nerding out about Nix and NixOS with Jon Seager, Canonical"
+  - title: "Nerding out about Nix and NixOS with Jon Seager, Canonical"
     description: |
       In this electrifying episode of "Nerding Out with Viktor," join us as we plunge into the dynamic world of Nix with Jon from Canonical. As the VP of Enterprise Engineering, Jon brings a treasure trove of experience, from his early days with Arch Linux to mastering Canonical's innovative automation tools like JuJu and charms.
 
@@ -112,7 +112,7 @@ episodes:
     season: 1
     episode_type: "full"
 
-  - title: "Episode 4 - Exploring the C2PA Standard with Dom Guinard from Digimarc"
+  - title: "Exploring the C2PA Standard with Dom Guinard from Digimarc"
     description: |
       Join Viktor in this exciting episode of "Nerding Out with Viktor" featuring Dom Guinard from DigiMarc. Dive into the intricate world of digital content standards and the burgeoning impact of generative AI.
 
@@ -145,7 +145,7 @@ episodes:
     season: 1
     episode_type: "full"
 
-  - title: "Episode 5 - A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
+  - title: "A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
     description: |
      In this episode of "Nerding Out With Viktor," host Viktor interviews Chris Fabian, co-founder of Giga, a project aimed at connecting every school in the world to the internet. Chris's career at UNICEF and his focus on technology for global good set the stage for this initiative. Giga, started about four years ago, addresses the staggering statistic that approximately 70% of schools worldwide are disconnected from the internet.
 
