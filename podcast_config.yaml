@@ -20,6 +20,7 @@ metadata:
   itunes_explicit: false
   itunes_author: Viktor Petersson
   itunes_email: self@vpetersson.com
+  rss_feed_url: https://podcast.nerdingoutwithviktor.com/podcast_feed.xml
 
 episodes:
   - title: "Welcome to 'Nerding Out With Viktor' - Episode 1 - Premieres January 1, 2024"
