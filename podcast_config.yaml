@@ -28,7 +28,7 @@ episodes:
       About This Episode:
       Join me, Viktor, a serial entrepreneur and a proud nerd, as we launch our very first episode of 'Nerding Out with Viktor'. In today's episode, we're setting the stage for what's to come in this exciting new series. Every fortnight, we'll explore the multifaceted world of technology, bringing you insightful discussions and expert opinions.
 
-      What We Cover
+      ## What We Cover
 
       * AI/ML
       * DevSecOps, DevOps, and Security
@@ -36,15 +36,15 @@ episodes:
       * The expansive universe of Open Source
       * Special focus on the latest tech trends and innovations
 
-      Special Guest
+      ## Special Guest
 
       Every episode features a subject matter expert, offering their unique insights and deep knowledge. Stay tuned to find out who our first expert guest is!
 
-      For Whom?
+      ## For Whom?
 
       This podcast is tailored for tech enthusiasts at all levels - from industry veterans to students and hobbyists with a passion for learning.
 
-      New Episodes
+      ## New Episodes
 
       Don't miss out! New episodes drop every fortnight. Make sure to subscribe and hit the notification bell to stay updated.
     publication_date: "2023-12-23T10:00:00"
@@ -117,7 +117,7 @@ episodes:
     description: |
       Join Viktor in this exciting episode of "Nerding Out with Viktor" featuring Dom Guinard from DigiMarc. Dive into the intricate world of digital content standards and the burgeoning impact of generative AI.
 
-      Episode Highlights
+      ## Episode Highlights
 
       * Dom's journey from conceptualizing the Web of Things to spearheading innovation at Digimarc.
       * Deep exploration of the C2PA (Coalition for Content Provenance and Authenticity) standard.
@@ -125,13 +125,13 @@ episodes:
       * The critical role of C2PA in the context of the US executive order on AI and digital content.
       * Technical aspects of C2PA, including metadata, watermarking, and its integration with hardware.
 
-      What You'll Learn
+      ## What You'll Learn
 
       * The significance of standards in the digital era.
       * C2PA's impact in fighting deepfakes and unauthorized content use.
       * How C2PA fits into current technological ecosystems, enhancing content trust and integrity.
 
-      Useful Links
+      ## Useful Links
 
       * [C2PA Standard](https://c2pa.org)
       * [Content Authenticity Initiative](https://contentauthenticity.org)
@@ -148,7 +148,7 @@ episodes:
 
   - title: "A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
     description: |
-     In this episode of "Nerding Out With Viktor," host Viktor interviews Chris Fabian, co-founder of Giga, a project aimed at connecting every school in the world to the internet. Chris's career at UNICEF and his focus on technology for global good set the stage for this initiative. Giga, started about four years ago, addresses the staggering statistic that approximately 70% of schools worldwide are disconnected from the internet.
+      In this episode of "Nerding Out With Viktor," host Viktor interviews Chris Fabian, co-founder of Giga, a project aimed at connecting every school in the world to the internet. Chris's career at UNICEF and his focus on technology for global good set the stage for this initiative. Giga, started about four years ago, addresses the staggering statistic that approximately 70% of schools worldwide are disconnected from the internet.
 
       Chris recounts his career journey, from establishing internet service providers in East Africa to innovating at UNICEF, where he helped initiate the first public sector crypto fund and a venture capital-like fund for technology solutions in emerging markets. These experiences revealed the critical need for internet access to support digital companies and led to the inception of Giga.
 
