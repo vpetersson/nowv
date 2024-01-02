@@ -16,33 +16,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python 3.8
-        uses: actions/setup-python@v2
-        with:
-          python-version: 3.8
-
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install yamllint
-          sudo apt-get -q update
-          sudo apt-get -q install ffmpeg
-
-      - name: Retrieve Podcast RSS Generator
-        run: |
-          git clone https://github.com/vpetersson/podcast-rss-generator.git
-          cd podcast-rss-generator
-          pip install -r requirements.txt
+          sudo apt-get update
+          sudo apt-get install yamllint
 
       - name: Ensure example file passes yamllint
         run: |
           yamllint -fgithub -d "{rules: {line-length: false}}" podcast_config.yaml
 
-      - name: Generate feed
-        run: |
-          cp podcast_config.yaml podcast-rss-generator/
-          cd podcast-rss-generator
-          python rss_generator.py
+      - name: Run Podcast RSS Generator
+        uses: vpetersson/podcast-rss-generator@master
+        with:
+          input_file: '/workspace/podcast_config.yaml'
+          output_file: '/workspace/podcast_feed.xml'
 
       - name: Validate output with xq
         run: |
