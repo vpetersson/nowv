@@ -35,12 +35,12 @@ jobs:
         run: |
           wget -q https://github.com/sibprogrammer/xq/releases/download/v1.2.3/xq_1.2.3_linux_amd64.tar.gz
           tar xfz xq_1.2.3_linux_amd64.tar.gz
-          cat podcast-rss-generator/podcast_feed.xml | ./xq
+          cat podcast_feed.xml | ./xq
 
       - uses: actions/upload-artifact@v2
         with:
           name: podcast_feed.xml
-          path: podcast-rss-generator/podcast_feed.xml
+          path: podcast_feed.xml
 
   deploy:
     runs-on: ubuntu-latest
