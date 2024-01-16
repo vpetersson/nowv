@@ -168,3 +168,18 @@ episodes:
     episode: 5
     season: 1
     episode_type: "full"
+
+  - title: "The Future of 5G and 4G: A Deep Dive with Guillaume Belanger"
+    description: |
+      Join us on a fascinating journey through the evolving landscape of 5G and 4G technologies in this episode of Nerding Out With Viktor. Our special guest, Guillaume Belanger from Canonical, brings a wealth of knowledge and experience in the telecom sector. Guillaume's insights shed light on how open source is revolutionizing the telecom industry, particularly in the management of private networks and projects.
+
+      The episode covers groundbreaking projects like Magma and SD-Core, the transformative potential of e-SIMs, and the intriguing prospect of 5G eventually becoming the new Wi-Fi standard. We delve into the technical nuances of 5G, exploring the core and radio networks, the importance of software-defined networking, and the intricacies of private 5G network setup.
+
+      Guillaume discusses the challenges and practical considerations in establishing private 5G networks, including hardware requirements and regulatory aspects. The episode also touches on the emerging roles of tech giants like Google and Amazon in the telecom industry.
+
+      Tune in to this episode of Nerding Out With Viktor for an in-depth discussion on the latest advancements in 5G and 4G technologies with expert Guillaume Belanger from Canonical.
+    publication_date: "2024-03-11T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E06.mp4"
+    episode: 6
+    season: 1
+    episode_type: "full"
