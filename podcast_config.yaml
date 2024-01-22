@@ -183,3 +183,25 @@ episodes:
     episode: 6
     season: 1
     episode_type: "full"
+  - title: "Coreboot Uncovered: BIOS Security, Supply Chain, and Vulnerabilities with Matt Devillier and David Hendricks"
+    description: |
+      In this comprehensive episode of "Nerding Out with Viktor," we delve into the intricate world of Coreboot, a leading open-source BIOS technology. Joining the discussion are Matt Devillier, also known as Mr. Chromebox, renowned for his contributions to Coreboot at Pureism and AMD, and David Hendricks, a seasoned expert with a background at major tech companies like Facebook, Google, and Amazon.
+
+      David Hendricks sets the stage by recalling his initial foray into Coreboot during his internship with project founder Ron Minnick. He narrates his experiences at Los Alamos National Lab and his pivotal role as the first firmware engineer for Google's Chrome OS team. Matt Devillier shares his journey from a hardware enthusiast to becoming a notable figure in the Coreboot community, with a focus on Intel-based Chrome OS devices.
+
+      The episode dives deep into the mechanics and significance of Coreboot, contrasting it with U-Boot and highlighting its varied applications, particularly in Chromebooks and server environments.
+
+      A significant segment of the conversation focuses on security within BIOS technology. The experts discuss Secure Boot, differentiate between Google's verified boot and UEFI Secure Boot, and emphasize BIOS control for robust security. They also examine critical BIOS vulnerabilities like LogoFail and PixieFail, underscoring their impact on the security landscape.
+
+      Supply chain security emerges as a key topic, with discussions around the importance of transparency and control in the firmware development process. The conversation delves into Software Bill of Materials (SBOMs) and their role in ensuring firmware integrity and trust, reflecting Coreboot's commitment to supply chain security.
+
+      For organizations contemplating a transition to Coreboot, the discussion illuminates the associated challenges and steps, emphasizing the need for early engagement with ODMs and the value of consulting services. The potential of RISC-V in the open hardware field and Coreboot's involvement in this evolving area is also explored.
+
+      Matt and David conclude the episode with insights into the circular economy and Coreboot’s role in extending the lifespan of hardware. They discuss its importance in developing countries and sustainable computing practices.
+
+      This episode of "Nerding Out with Viktor" offers a thorough understanding of Coreboot, its impact on technology, its crucial role in BIOS security and supply chain integrity, and a vision for the future of BIOS technology and open-source firmware development.
+    publication_date: "2024-03-25T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E07.mp4"
+    episode: 7
+    season: 1
+    episode_type: "full"
