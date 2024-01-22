@@ -183,31 +183,31 @@ episodes:
     episode: 6
     season: 1
     episode_type: "full"
-  - title: "Coreboot Uncovered: BIOS Security, Supply Chain, and Vulnerabilities with Matt Devillier and David Hendricks"
+  - title: "coreboot Uncovered: BIOS Security, Supply Chain, and Vulnerabilities with Matt DeVillier and David Hendricks"
     description: |
-      In this comprehensive episode of "Nerding Out with Viktor," we delve into the intricate world of Coreboot, a leading open-source BIOS technology. Joining the discussion are Matt Devillier, also known as Mr. Chromebox, renowned for his contributions to Coreboot at Pureism and AMD, and David Hendricks, a seasoned expert with a background at major tech companies like Facebook, Google, and Amazon.
+      In this comprehensive episode of "Nerding Out with Viktor," we delve into the intricate world of coreboot, a leading open-source BIOS technology. Joining the discussion are Matt DeVillier, also known as Mr. Chromebox, renowned for his contributions to coreboot, first as a community member, and later professionally at Purism and AMD. Also joining is David Hendricks, a seasoned expert with a background at major tech companies like Facebook, Google, and Amazon.
 
-      David Hendricks sets the stage by recalling his initial foray into Coreboot during his internship with project founder Ron Minnick. He narrates his experiences at Los Alamos National Lab and his pivotal role as the first firmware engineer for Google's Chrome OS team. Matt Devillier shares his journey from a hardware enthusiast to becoming a notable figure in the Coreboot community, with a focus on Intel-based Chrome OS devices.
+      David Hendricks sets the stage by recalling his initial foray into coreboot during his internship with project founder Ron Minnick. He narrates his experiences at Los Alamos National Lab and his pivotal role as the first firmware engineer for Google's Chrome OS team. Matt DeVillier shares his journey from a hardware enthusiast to becoming a notable figure in the coreboot community, with a focus on x86-based Chrome OS devices.
 
-      The episode dives deep into the mechanics and significance of Coreboot, contrasting it with U-Boot and highlighting its varied applications, particularly in Chromebooks and server environments.
+      The episode dives deep into the mechanics and significance of coreboot, contrasting it with U-Boot and highlighting its varied applications, particularly in Chromebooks and server environments.
 
       A significant segment of the conversation focuses on security within BIOS technology. The experts discuss Secure Boot, differentiate between Google's verified boot and UEFI Secure Boot, and emphasize BIOS control for robust security. They also examine critical BIOS vulnerabilities like LogoFail and PixieFail, underscoring their impact on the security landscape.
 
-      Supply chain security emerges as a key topic, with discussions around the importance of transparency and control in the firmware development process. The conversation delves into Software Bill of Materials (SBOMs) and their role in ensuring firmware integrity and trust, reflecting Coreboot's commitment to supply chain security.
+      Supply chain security emerges as a key topic, with discussions around the importance of transparency and control in the firmware development process. The conversation delves into Software Bill of Materials (SBOMs) and their role in ensuring firmware integrity and trust, reflecting coreboot's commitment to supply chain security.
 
-      For organizations contemplating a transition to Coreboot, the discussion illuminates the associated challenges and steps, emphasizing the need for early engagement with ODMs and the value of consulting services. The potential of RISC-V in the open hardware field and Coreboot's involvement in this evolving area is also explored.
+      For organizations contemplating a transition to coreboot, the discussion illuminates the associated challenges and steps, emphasizing the need for early engagement with ODMs and the value of consulting services. The potential of RISC-V in the open hardware field and coreboot's involvement in this evolving area is also explored.
 
-      Matt and David conclude the episode with insights into the circular economy and Coreboot’s role in extending the lifespan of hardware. They discuss its importance in developing countries and sustainable computing practices.
+      Matt and David conclude the episode with insights into the circular economy and coreboot’s role in extending the lifespan of hardware. They discuss its importance in developing countries and sustainable computing practices.
 
-      This episode of "Nerding Out with Viktor" offers a thorough understanding of Coreboot, its impact on technology, its crucial role in BIOS security and supply chain integrity, and a vision for the future of BIOS technology and open-source firmware development.
+      This episode of "Nerding Out with Viktor" offers a thorough understanding of coreboot, its impact on technology, its crucial role in BIOS security and supply chain integrity, and a vision for the future of BIOS technology and open-source firmware development.
 
       ## Useful Resources
 
-      * Discover more about Coreboot, including consultant links (coreboot IBVs), hardware vendors using Coreboot, and extensive documentation at [Coreboot's homepage](https://www.coreboot.org).
-      * Explore [MrChromebox.tech](https://mrchromebox.tech) for Matt Devillier's (Mr. Chromebox) custom distribution of Coreboot.
+      * Discover more about coreboot, including consultant links (coreboot IBVs), hardware vendors using coreboot, and extensive documentation at [coreboot's homepage](https://www.coreboot.org).
+      * Explore [MrChromebox.tech](https://mrchromebox.tech) for Matt DeVillier's (Mr. Chromebox) custom distribution of coreboot.
       * Access [Converged Security Suite](https://github.com/9elements/converged-security-suite), a suite of tools designed for provisioning Bootguard, enhancing the security of your devices.
-      * Utilize [goswid](https://github.com/9elements/goswid), a tool for generating Software Bill of Materials (SBOM) within Coreboot, ensuring firmware transparency and integrity.
-      * For developers and enthusiasts, find comprehensive information on Chrome OS Devices, including those powered by Coreboot, at [Developer Information for Chrome OS Devices](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices). Note that almost all recent x86 and ARM models of ChromeOS devices use Coreboot, with the exception of the earliest models.
+      * Utilize [goswid](https://github.com/9elements/goswid), a tool for generating Software Bill of Materials (SBOM) within coreboot, ensuring firmware transparency and integrity.
+      * For developers and enthusiasts, find comprehensive information on Chrome OS Devices, including those powered by coreboot, at [Developer Information for Chrome OS Devices](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices). Note that almost all recent x86 and ARM models of ChromeOS devices use coreboot, with the exception of the earliest models.
 
     publication_date: "2024-03-25T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E07.mp4"
