@@ -200,6 +200,15 @@ episodes:
       Matt and David conclude the episode with insights into the circular economy and Coreboot’s role in extending the lifespan of hardware. They discuss its importance in developing countries and sustainable computing practices.
 
       This episode of "Nerding Out with Viktor" offers a thorough understanding of Coreboot, its impact on technology, its crucial role in BIOS security and supply chain integrity, and a vision for the future of BIOS technology and open-source firmware development.
+
+      ## Useful Resources
+
+      * Discover more about Coreboot, including consultant links (coreboot IBVs), hardware vendors using Coreboot, and extensive documentation at [Coreboot's homepage](https://www.coreboot.org).
+      * Explore [MrChromebox.tech](https://mrchromebox.tech) for Matt Devillier's (Mr. Chromebox) custom distribution of Coreboot.
+      * Access [Converged Security Suite](https://github.com/9elements/converged-security-suite), a suite of tools designed for provisioning Bootguard, enhancing the security of your devices.
+      * Utilize [goswid](https://github.com/9elements/goswid), a tool for generating Software Bill of Materials (SBOM) within Coreboot, ensuring firmware transparency and integrity.
+      * For developers and enthusiasts, find comprehensive information on Chrome OS Devices, including those powered by Coreboot, at [Developer Information for Chrome OS Devices](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices). Note that almost all recent x86 and ARM models of ChromeOS devices use Coreboot, with the exception of the earliest models.
+
     publication_date: "2024-03-25T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E07.mp4"
     episode: 7
