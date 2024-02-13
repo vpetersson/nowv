@@ -113,13 +113,13 @@ episodes:
     season: 1
     episode_type: "full"
 
-  - title: "Exploring the C2PA Standard with Dom Guinard from DigiMarc"
+  - title: "Exploring the C2PA Standard with Dom Guinard from Digimarc"
     description: |
-      Join Viktor in this exciting episode of "Nerding Out with Viktor" featuring Dom Guinard from DigiMarc. Dive into the intricate world of digital content standards and the burgeoning impact of generative AI.
+      Join Viktor in this exciting episode of "Nerding Out with Viktor" featuring Dom Guinard from Digimarc. Dive into the intricate world of digital content standards and the burgeoning impact of generative AI.
 
       ## Episode Highlights
 
-      * Dom's journey from conceptualizing the Web of Things to spearheading innovation at DigiMarc.
+      * Dom's journey from conceptualizing the Web of Things to spearheading innovation at Digimarc.
       * Deep exploration of the C2PA (Coalition for Content Provenance and Authenticity) standard.
       * Tackling dual digital content challenges: protecting creator rights and ensuring authenticity.
       * The critical role of C2PA in the context of the US executive order on AI and digital content.
@@ -135,11 +135,11 @@ episodes:
 
       * [C2PA Standard](https://c2pa.org)
       * [Content Authenticity Initiative](https://contentauthenticity.org)
-      * [DigiMarc's C2PA Chrome Extension](https://chromewebstore.google.com/detail/c2pa-content-credentials/mjkaocdlpjmphfkjndocehcdhbigaafp?hl=en&pli=1)
+      * [Digimarc's C2PA Chrome Extension](https://chromewebstore.google.com/detail/c2pa-content-credentials/mjkaocdlpjmphfkjndocehcdhbigaafp?hl=en&pli=1)
 
       About Dom
 
-      A visionary in IoT and digital standards, Dom's work at DigiMarc and contributions to C2PA are shaping the future of digital content and authenticity.
+      A visionary in IoT and digital standards, Dom's work at Digimarc and contributions to C2PA are shaping the future of digital content and authenticity.
     publication_date: "2024-02-13T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E04.mp4"
     episode: 4
