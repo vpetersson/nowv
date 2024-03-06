@@ -242,3 +242,13 @@ episodes:
     episode: 9
     season: 1
     episode_type: "full"
+  - title: "Revolutionizing Firmware Updates in Linux: A Deep Dive with Experts"
+    description: |
+      In this enlightening episode of "Nerding Out with Viktor," we delve into the complex world of firmware updates within the Linux ecosystem. Join us as Viktor welcomes Richard Hughes of Red Hat and Mario Limonciello of AMD, two leading figures behind the fwupd project. With over two decades of experience in open-source, Richard shares his journey from creating essential tools like PackageKit to spearheading firmware update solutions. Mario, with a rich background in enabling Linux on various devices at AMD and Dell, dives into the collaboration that led to significant advancements in firmware updates for Linux.
+
+      Discover the challenges and triumphs in developing fwupd and the Linux Vendor Firmware Service (LVFS), services that have transformed how firmware updates are deployed and managed across millions of devices. Learn about the unique protocols, vendor collaborations, and future visions that drive this project. Whether you're a tech enthusiast, developer, or someone curious about the backend of your device's updates, this episode offers invaluable insights into a crucial aspect of modern computing.
+    publication_date: "2024-05-06T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E10.mp4"
+    episode: 10
+    season: 1
+    episode_type: "full"
