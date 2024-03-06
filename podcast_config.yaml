@@ -232,3 +232,13 @@ episodes:
     episode: 8
     season: 1
     episode_type: "full"
+  - title: "Mastering OpenSSF Scorecards & SBOMs with Chris Swan"
+    description: |
+      Dive into the intricacies of open source security in this engaging episode of Nerding Out with Viktor featuring Chris Swan, a seasoned engineer at Atsign with a storied career from the Royal Navy to the forefront of tech innovation. This episode zeroes in on the pivotal role of SBOMs (Software Bill of Materials) and OpenSSF Scorecards in bolstering software security and transparency. Chris Swan shares his comprehensive insights into how Atsign leverages these tools to not only secure their networking platform but also to solidify trust with their users.
+
+      The conversation unveils the significance of OpenSSF within the Linux Foundation, spotlighted through Atsign's adoption of scorecards, demonstrating a deep commitment to security. Further, the dialogue navigates through the challenges and solutions in dependency management, the cultural shifts towards secure coding practices, and the broader implications for the tech industry. Aimed at developers, cybersecurity aficionados, and IT professionals, this episode is packed with expert advice, strategic foresight, and practical takeaways on ensuring security in open-source projects and beyond.
+    publication_date: "2024-04-22T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E09.mp4"
+    episode: 9
+    season: 1
+    episode_type: "full"
