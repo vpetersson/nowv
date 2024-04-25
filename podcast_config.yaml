@@ -266,3 +266,11 @@ episodes:
     episode: 11
     season: 1
     episode_type: "full"
+  - title: "Transforming Tech with Eben Upton: Exploring Raspberry Pi’s Global Impact from Education to Industry"
+    description: |
+      Dive into this engaging episode of "Nerding Out with Viktor" where Viktor, founder of Screenly, sits down with Eben Upton, the visionary behind Raspberry Pi. Explore the inspiring journey of Raspberry Pi, from its inception as a tool to enhance computer science education to its significant role in industries, including powering digital signage solutions like Screenly. This episode delves into key issues such as SD card durability and the intriguing potential of RISC-V in Raspberry Pi platforms. Perfect for tech enthusiasts, educators, and industry professionals looking to understand the intersection of technology, education, and business innovation. Tune in now for invaluable insights from Eben Upton on the transformative impact of Raspberry Pi!
+    publication_date: "2024-06-03T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E12.mp4"
+    episode: 12
+    season: 1
+    episode_type: "full"
