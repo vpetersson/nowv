@@ -274,3 +274,11 @@ episodes:
     episode: 12
     season: 1
     episode_type: "full"
+  - title: "Exploring the Depths of Linux and Open Source Innovation with Mark Shuttleworth"
+    description: |
+      Join Viktor on "Nerding Out with Viktor" as we dive deep into the fascinating world of Linux and open source with none other than Mark Shuttleworth, founder of Canonical and Ubuntu. In this insightful episode, Mark shares his journey from starting a certificate authority in the early days of the internet to pioneering space tourism and ultimately shaping the Linux ecosystem with Ubuntu. Discover the evolution of Ubuntu, the impact of snaps, and Mark's vision for the future of open source technology. Whether you're a Linux enthusiast, a tech professional, or someone curious about the intersection of technology and business, this conversation offers a wealth of knowledge and inspiration. Tune in to uncover the stories and strategies behind one of the leading figures in technology today.
+    publication_date: "2024-06-17T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E13.mp4"
+    episode: 13
+    season: 1
+    episode_type: "full"
