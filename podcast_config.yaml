@@ -311,4 +311,52 @@ episodes:
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E14.mp4"
     episode: 14
     season: 1
+  - title: "Unlocking Firmware Secrets with Christian Walter: BIOS Vulnerabilities & Security Insights"
+    description: |
+      In this captivating episode of Nerding Out with Viktor, we are joined by Christian Walter from 9Elements, a leading expert in firmware and hardware security. Dive deep into the world of firmware vulnerabilities, BIOS security, and the cutting-edge advancements in open-source firmware.
+
+      Welcome back to another episode of Nerding Out with Viktor! Today, we're thrilled to have Christian Walter from 9Elements, an industry leader in firmware and hardware security. Christian brings years of experience in IT security, hardware security, and firmware development. Join us as we explore the intricacies of firmware vulnerabilities, BIOS security, and the future of open-source firmware.
+
+      Christian kicks off the episode by sharing his journey into the world of IT security and hardware. With over six years at 9Elements, he leads the firmware development department and has co-founded a company focused on firmware testing. Christian is also a key figure in the Open Source Firmware Foundation, a non-profit organization dedicated to advancing open-source firmware.
+
+      Viktor and Christian dive into two significant BIOS vulnerabilities: LogoFAIL and PixieFAIL. Christian explains the technical details of these vulnerabilities, their impact, and why they are critical. LogoFAIL involves vulnerabilities in the image parser of BIOS firmware, allowing attackers to execute arbitrary code. PixieFAIL, on the other hand, targets the network boot process, enabling remote code execution.
+
+      The discussion highlights the increasing attention on firmware security. Christian points out that firmware has historically been overlooked, but recent vulnerabilities have brought it to the forefront. The US government's designation of firmware as critical software and initiatives like the NIST 800 guidelines have pushed for more stringent security measures.
+
+      The conversation shifts to Trusted Platform Modules (TPMs). Christian elaborates on different types of TPMs, their role in securing boot processes, and a recent vulnerability discovered in Intel's TPMs. He explains how improper lockdown of GPIO configurations can lead to serious security breaches, allowing attackers to unseal secrets stored in TPMs.
+
+      Christian introduces the Firmware CI Project, an initiative by 9Elements to bring modern testing and development practices to firmware. He discusses the challenges of testing firmware on hardware and how the project aims to simplify and automate these processes, making it easier for companies to ensure firmware security and reliability.
+
+      Christian talks about the Open Source Firmware Foundation (OSFF), its goals, and the importance of having a neutral ground for developing and promoting open-source firmware standards. He highlights the involvement of major companies like Siemens, Google, and Supermicro, and the efforts to drive adoption and improve firmware security.
+
+      Viktor and Christian discuss the recent announcement of Insides AI BIOS. Christian shares his skepticism about the integration of AI in firmware, emphasizing the importance of keeping firmware simple and secure. He raises concerns about potential security risks and the need for clear, deterministic behavior in firmware operations.
+
+      The episode wraps up with a shout-out to the upcoming Open Source Firmware Conference, a must-attend event for anyone interested in firmware development and security. Christian invites listeners to join the conference, connect with industry experts, and explore the latest advancements in open-source firmware.
+
+      Don't miss this insightful episode with Christian Walter. Whether you're a firmware developer, security professional, or tech enthusiast, there's something here for everyone. Tune in to Nerding Out with Viktor and stay ahead in the ever-evolving world of firmware and hardware security.
+
+      Open Source Firmware Conference - September 3rd to 5th in Germany. Be there to learn from the best in the industry!
+    publication_date: "2024-07-01T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E14.mp4"
+    episode: 14
+    season: 1
+    episode_type: "full"
+    episode_type: "full"
+  - title: "Past, Present, and Future of Computing with Bryan Cantrill, CTO of Oxide Computer Company"
+    description: |
+      In this episode of "Nerding Out with Viktor," we dive deep into the world of computing with Bryan Cantrill, the CTO and co-founder of Oxide Computer Company. Bryan shares his fascinating journey, beginning with his groundbreaking work on DTrace at Sun Microsystems, and how it revolutionized system monitoring by providing dynamic instrumentation of running systems.
+
+      Bryan explains the innovative approach and principles behind DTrace, emphasizing its focus on observation over modification, ensuring absolute safety and minimal impact on system performance. He contrasts DTrace with modern tools like eBPF, highlighting the different philosophies and applications of these technologies.
+
+      The conversation shifts to Bryan's experiences at Joyent, where he encountered the challenges of operating a public cloud on commodity hardware. He recounts how these experiences and his background at Sun Microsystems led to the founding of Oxide Computer Company.
+
+      At Oxide, Bryan and his team aim to revolutionize cloud infrastructure by integrating hardware and software design, offering a holistic solution that provides the efficiency and flexibility of cloud computing on-premises. He delves into the innovative design choices, like using larger fans for better cooling and efficiency, and developing their own service processors and operating systems to ensure seamless integration and high performance.
+
+      The episode concludes with a discussion on the current trends in cloud computing, the slowing down of Moore's Law, and the economic and practical benefits of owning infrastructure versus renting it from public cloud providers. Bryan emphasizes the need for modern, scalable, and efficient computing solutions that can be deployed both in the cloud and on-premises, making a compelling case for Oxide's approach.
+
+      Join us for this insightful conversation as we explore the evolution of computing technology and the future of cloud infrastructure with one of the industry's leading innovators.
+    publication_date: "2024-07-15T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E15.mp4"
+    episode: 15
+    season: 1
     episode_type: "full"
