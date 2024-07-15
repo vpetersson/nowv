@@ -9,7 +9,6 @@ metadata:
     Screenly, a venture Viktor bootstrapped, stands at the pinnacle of his achievements. It's the world's first developer-friendly digital signage solution, and its flagship product now powers over 10,000 screens globally. In addition, Viktor's innovative streak led to the development of Anthias, a leading open-source digital signage solution, underscoring his role as an industry innovator.
 
     In Nerding Out With Viktor, listeners are treated to rich discussions with tech experts in areas such as AI, software development, cybersecurity, and hardware advancements. Viktor's unique experiences, honed in Silicon Valley and through his entrepreneurial ventures, provide a compelling backdrop for these insightful conversations, making complex tech topics accessible and engaging.
-
     Perfect for tech enthusiasts, budding entrepreneurs, or anyone curious about the tech landscape's future, "Nerding Out with Viktor" is the ultimate podcast for insightful, thought-provoking discussions. Join Viktor as he delves into conversations with the minds shaping our technological world.
 
     Subscribe to Nerding Out With Viktor and join a community where deep nerdiness and entrepreneurial insight blend in exciting dialogues.
@@ -282,35 +281,6 @@ episodes:
     episode: 13
     season: 1
     episode_type: "full"
-  - title: "Unlocking Firmware Secrets with Christian Walter: BIOS Vulnerabilities & Security Insights"
-    description: |
-      In this captivating episode of Nerding Out with Viktor, we are joined by Christian Walter from 9Elements, a leading expert in firmware and hardware security. Dive deep into the world of firmware vulnerabilities, BIOS security, and the cutting-edge advancements in open-source firmware.
-
-      Welcome back to another episode of Nerding Out with Viktor! Today, we're thrilled to have Christian Walter from 9Elements, an industry leader in firmware and hardware security. Christian brings years of experience in IT security, hardware security, and firmware development. Join us as we explore the intricacies of firmware vulnerabilities, BIOS security, and the future of open-source firmware.
-
-      Christian kicks off the episode by sharing his journey into the world of IT security and hardware. With over six years at 9Elements, he leads the firmware development department and has co-founded a company focused on firmware testing. Christian is also a key figure in the Open Source Firmware Foundation, a non-profit organization dedicated to advancing open-source firmware.
-
-      Viktor and Christian dive into two significant BIOS vulnerabilities: LogoFAIL and PixieFAIL. Christian explains the technical details of these vulnerabilities, their impact, and why they are critical. LogoFAIL involves vulnerabilities in the image parser of BIOS firmware, allowing attackers to execute arbitrary code. PixieFAIL, on the other hand, targets the network boot process, enabling remote code execution.
-
-      The discussion highlights the increasing attention on firmware security. Christian points out that firmware has historically been overlooked, but recent vulnerabilities have brought it to the forefront. The US government's designation of firmware as critical software and initiatives like the NIST 800 guidelines have pushed for more stringent security measures.
-
-      The conversation shifts to Trusted Platform Modules (TPMs). Christian elaborates on different types of TPMs, their role in securing boot processes, and a recent vulnerability discovered in Intel's TPMs. He explains how improper lockdown of GPIO configurations can lead to serious security breaches, allowing attackers to unseal secrets stored in TPMs.
-
-      Christian introduces the Firmware CI Project, an initiative by 9Elements to bring modern testing and development practices to firmware. He discusses the challenges of testing firmware on hardware and how the project aims to simplify and automate these processes, making it easier for companies to ensure firmware security and reliability.
-
-      Christian talks about the Open Source Firmware Foundation (OSFF), its goals, and the importance of having a neutral ground for developing and promoting open-source firmware standards. He highlights the involvement of major companies like Siemens, Google, and Supermicro, and the efforts to drive adoption and improve firmware security.
-
-      Viktor and Christian discuss the recent announcement of Insides AI BIOS. Christian shares his skepticism about the integration of AI in firmware, emphasizing the importance of keeping firmware simple and secure. He raises concerns about potential security risks and the need for clear, deterministic behavior in firmware operations.
-
-      The episode wraps up with a shout-out to the upcoming Open Source Firmware Conference, a must-attend event for anyone interested in firmware development and security. Christian invites listeners to join the conference, connect with industry experts, and explore the latest advancements in open-source firmware.
-
-      Don't miss this insightful episode with Christian Walter. Whether you're a firmware developer, security professional, or tech enthusiast, there's something here for everyone. Tune in to Nerding Out with Viktor and stay ahead in the ever-evolving world of firmware and hardware security.
-
-      Open Source Firmware Conference - September 3rd to 5th in Germany. Be there to learn from the best in the industry!
-    publication_date: "2024-07-01T00:00:00"
-    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E14.mp4"
-    episode: 14
-    season: 1
   - title: "Unlocking Firmware Secrets with Christian Walter: BIOS Vulnerabilities & Security Insights"
     description: |
       In this captivating episode of Nerding Out with Viktor, we are joined by Christian Walter from 9Elements, a leading expert in firmware and hardware security. Dive deep into the world of firmware vulnerabilities, BIOS security, and the cutting-edge advancements in open-source firmware.
