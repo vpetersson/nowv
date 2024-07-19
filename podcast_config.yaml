@@ -330,3 +330,27 @@ episodes:
     episode: 15
     season: 1
     episode_type: "full"
+  - title: "SBOMs and Cybersecurity: A Deep Dive with Allan Friedman"
+    description: |
+      Key Discussion Points:
+
+      * Understanding CISA: Allan explains the role and mission of CISA in defending and securing the American civilian government and critical infrastructure.
+      * Introduction to SBOMs: We explore the concept of Software Bill of Materials, their origin, and why they are crucial for cybersecurity.
+      * SBOM Development and Industry Impact: Allan discusses the evolution of SBOMs, the executive orders that have accelerated their adoption, and the international collaborations driving their implementation.
+      * Technical Aspects of SBOMs: We delve into the specifics of SBOM formats like CycloneDX and SPDX, and their roles in different sectors.
+      * Challenges and Solutions: We address common challenges in generating and using SBOMs, including the need for automation and the complexities of dynamic software environments.
+      * Auxiliary Features and Future Trends: An overview of related tools and standards such as VEX (Vulnerability Exploitability Exchange) and the importance of attestation in securing SBOMs.
+
+      Highlights:
+
+      * Allan's insights on the intersection of open-source software and SBOMs.
+      * The role of SBOMs in enhancing transparency and security in software development and deployment.
+      * The impact of international policies and frameworks on SBOM adoption and standardization.
+      * Practical advice for organizations starting their journey with SBOMs and the future of secure software supply chains.
+
+      Join us for an enlightening discussion that uncovers the importance of SBOMs in today's cybersecurity landscape and provides practical guidance on leveraging these tools for better software security.
+    publication_date: "2024-07-29T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E16.mp4"
+    episode: 16
+    season: 1
+    episode_type: "full"
