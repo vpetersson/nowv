@@ -354,7 +354,7 @@ episodes:
     episode: 16
     season: 1
     episode_type: "full"
-  - title: "Daniel Stenberg on Curl's Journey: From Amiga Demos to Internet Transfers"
+  - title: "Daniel Stenberg on Curl's Journey: From C64 Demos to Internet Transfers"
     description: |
       Welcome to another exciting episode of "Nerding Out with Viktor!" Today, we have a very special guest, Daniel Stenberg, the founder of Curl. For those unfamiliar, Curl is a command-line tool used for internet transfers, supporting 28 different URL schemes and widely adopted around the world. Daniel shares his fascinating journey from early programming on the Commodore 64 and Amiga, to the creation and evolution of Curl, a tool that has become indispensable for developers globally.
 
