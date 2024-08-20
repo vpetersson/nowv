@@ -374,3 +374,74 @@ episodes:
     episode: 17
     season: 1
     episode_type: "full"
+  - title: "Exploring the Future of AI: Luke Marsden Unveils Helix and the Open Source Revolution"
+    description: |
+      In this episode of "Nerding Out with Viktor," I’m excited to bring you an in-depth conversation with Luke Marsden, an AI expert and the visionary behind Helix. As the landscape of artificial intelligence rapidly evolves, Luke shares his unique insights into the world of large language models (LLMs), AI technology, and the revolutionary potential of open-source models.
+
+      ** What You’ll Learn in This Episode:**
+
+      **1. The Foundations of LLMs:**
+      We begin by exploring the basics of large language models (LLMs), breaking down complex concepts into understandable terms. Luke explains how LLMs function as mathematical structures capable of processing and generating human-like text, revolutionizing everything from customer service to content creation. Whether you’re a tech enthusiast or new to AI, this segment offers a clear and concise introduction.
+
+      **2. The AI Landscape:**
+      The conversation then shifts to the current state of AI, where Luke discusses the impact of OpenAI’s ChatGPT and how it marked a turning point in the AI world. We explore how this innovation triggered a surge in AI adoption and inspired the development of powerful open-source alternatives. Luke sheds light on how companies like Meta, Google, and Microsoft are shaping the future of AI, and why open-source models are gaining traction.
+
+      **3. Open Source AI vs. Proprietary Models:**
+      Luke delves into the ongoing debate between open-source AI models and proprietary systems. With open-source models like Meta’s LLaMA and the newly emerging Mistral offering competitive alternatives, we discuss what this means for businesses, developers, and the future of AI. Luke argues that open-source models are not only catching up but are also critical for ensuring data privacy and security.
+
+      **4. Introducing Helix:**
+      We’re thrilled to give you an exclusive first look at Helix, a groundbreaking platform that allows businesses to harness the power of AI while maintaining full control over their data. Helix offers a comprehensive suite of tools for deploying, managing, and fine-tuning AI models on local infrastructure or cloud-based GPUs. Luke explains how Helix can be a game-changer for businesses looking to integrate AI without compromising on security or compliance.
+
+      **5. Live Demo:**
+      Luke provides a live demonstration of Helix, showcasing its versatility and power. Watch as he walks us through real-world applications, including creating custom chatbots, integrating with APIs, and deploying AI models locally. The demo highlights how Helix simplifies the process of building and managing AI-powered applications, making it accessible for businesses of all sizes.
+
+      **6. Security and Ethics in AI:**
+      As AI becomes more integrated into business operations, the importance of security and ethics cannot be overstated. Luke discusses the challenges of keeping data secure when using AI and the risks of AI "jailbreaking." We explore best practices for ensuring that your AI implementations are safe, compliant with regulations like GDPR, and free from unintended biases or vulnerabilities.
+
+      **7. The Road to AGI:**
+      Is Artificial General Intelligence (AGI) on the horizon? Luke shares his perspective on the future of AI and the potential for AGI. While some experts predict rapid advancements, Luke offers a more measured view, suggesting that we’re likely on an incremental path rather than racing toward AGI. We discuss the implications of this for developers, businesses, and society as a whole.
+
+      **8. Practical Applications of AI in Business:**
+      Luke and I explore how AI is already transforming industries, from healthcare to retail. We discuss practical examples of how businesses can use AI to enhance operations, improve customer experiences, and stay competitive. Whether it’s automating routine tasks or providing personalized recommendations, AI is becoming an indispensable tool in the modern business toolkit.
+
+      **9. Empowering Developers and Businesses:**
+      We wrap up the episode by discussing how developers and businesses can leverage AI to drive innovation. Luke emphasizes the importance of embracing AI as a strategic asset and offers advice on how to start integrating AI into your workflows. From prototyping new AI-powered applications to scaling them across the enterprise, Helix provides the infrastructure and tools needed to succeed.
+
+      ** Key Insights:**
+      - **LLMs Demystified**: A clear explanation of large language models.
+      - **AI Industry Trends**: The impact of ChatGPT and the rise of open-source models.
+      - **Helix Platform Overview**: A new way to deploy AI locally and securely.
+      - **Live Demo**: Practical use cases and how Helix works in real-time.
+      - **AI Security**: Strategies for protecting your data and avoiding pitfalls.
+      - **Future of AI**: Understanding the journey toward AGI and beyond.
+      - **Business Applications**: Real-world examples of AI transforming industries.
+
+      If you’re passionate about AI and its potential to change the world, this episode is a must-watch. Luke Marsden’s insights and the Helix platform offer a glimpse into the future of AI, where open-source models and secure, local deployment are key to unlocking the full potential of artificial intelligence.
+    publication_date: "2024-08-26T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E18.mp4"
+    episode: 18
+    season: 1
+    episode_type: "full"
+  - title: "Unpacking Docker's Journey: Justin Cormack on DevOps, Containerization, and the Future of Wasm"
+    description: |
+      Highlights from the Episode:
+        - London DevOps Scene: Justin reminisces about the early days of the London DevOps and Kubernetes scene, reflecting on how London played a pivotal role in shaping the global DevOps community.
+        - Docker's Origins: Justin shares his first experiences with Docker, highlighting the early challenges and the rapid rise of Docker in the cloud-native ecosystem.
+        - Containers vs. VMs: Justin debunks the age-old debate of containers versus VMs, explaining why this framing misses the mark and how Docker's success lies in simplifying application packaging and deployment.
+        - Docker's Business Evolution: A detailed look into Docker's significant pivot in 2019, where the company split into two, focusing on developers and the cloud while selling off Docker Enterprise. Justin provides clarity on what this meant for the company and its direction.
+        - The Docker Desktop Controversy: Justin addresses the controversy surrounding Docker Desktop's pricing changes, offering insight into the business decisions behind the move and how Docker continues to invest in its developer tools.
+        - Behind Docker Hub: Get an inside look at Docker Hub's infrastructure, the challenges of running a global service at scale, and the ongoing efforts to optimize and manage costs effectively.
+        - Docker Scout and SBOMs: Discover Docker Scout's role in generating SBOMs (Software Bill of Materials) and how it enhances security by providing real-time vulnerability alerts and remediation guidance.
+        - Wasm's Potential: Explore the exciting world of WebAssembly (Wasm) as Justin discusses Docker's exploration into Wasm, its implications for server-side and browser-based applications, and why Wasm could be a game-changer for developers.
+
+      Key Takeaways:
+        - Docker's success stems not just from technology, but from understanding and enabling the massive shift towards microservices, the cloud, and modern software development practices.
+        - The future of containerization is deeply intertwined with ongoing security improvements, standardization efforts, and emerging technologies like Wasm, which promise to further transform the landscape.
+        - Docker continues to innovate, focusing on making tools that empower developers while addressing the practical challenges of running software at scale.
+
+      Don't forget to like, subscribe, and hit the notification bell to stay updated on the latest episodes of "Nerding Out with Viktor," where we dive deep into the tech world with industry leaders and pioneers.
+    publication_date: "2024-09-09T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S01E19.mp4"
+    episode: 19
+    season: 1
+    episode_type: "full"
