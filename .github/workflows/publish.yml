@@ -90,7 +90,6 @@ jobs:
 
   generate-audio:
     runs-on: ubuntu-latest
-    needs: build
     steps:
       - uses: actions/checkout@v4
 
@@ -136,7 +135,10 @@ jobs:
         run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
 
       - name: Copy converted MP3s
-        run: ./mc cp *.mp3  r2-nowv/nerdingoutwithviktor-storage/
+        run: |
+          for file in *.mp3; do
+            ./mc cp "$file" r2-nowv/nerdingoutwithviktor-storage/
+          done
 
   deploy:
     runs-on: ubuntu-latest
