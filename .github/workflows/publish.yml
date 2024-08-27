@@ -134,7 +134,7 @@ jobs:
     runs-on: ubuntu-latest
     needs:
     - build
-    - generate-audio-feed
+    - build-audio-feed
     if: github.ref == 'refs/heads/master'
     steps:
       - uses: actions/download-artifact@v2
