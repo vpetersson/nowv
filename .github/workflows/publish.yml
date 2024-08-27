@@ -128,10 +128,6 @@ jobs:
     if: github.ref == 'refs/heads/master'
     steps:
       - uses: actions/download-artifact@v2
-        with:
-          name:
-          - podcast_feed.xml
-          - podcast_feed_audio.xml
 
       - name: Install mc
         run: |
