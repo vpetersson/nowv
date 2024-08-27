@@ -120,6 +120,11 @@ jobs:
             fi
           done
 
+      - name: Install mc
+        run: |
+          wget -q https://dl.min.io/client/mc/release/linux-amd64/mc
+          chmod +x mc
+
       - name: Set up mc
         env:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
