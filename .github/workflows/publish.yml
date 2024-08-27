@@ -137,7 +137,7 @@ jobs:
       - name: Copy converted MP3s
         run: |
           for file in *.mp3; do
-            if [ -f $file" ]; then
+            if [ -f "$file" ]; then
               ./mc cp "$file" r2-nowv/nerdingoutwithviktor-storage/
             fi
           done
