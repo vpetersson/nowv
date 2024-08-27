@@ -61,6 +61,11 @@ jobs:
           mv yq_linux_amd64 yq
           chmod +x yq
 
+      - name: Install xq
+        run: |
+          wget -q https://github.com/sibprogrammer/xq/releases/download/v${XQ_VERSION}/xq_${XQ_VERSION}_linux_amd64.tar.gz
+          tar xfz xq_${XQ_VERSION}_linux_amd64.tar.gz
+
       - name: Generate audio-only feed
         run: |
           cp podcast_config.yaml podcast_config_audio.yaml
