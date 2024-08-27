@@ -13,6 +13,7 @@ on:
 env:
   XQ_VERSION: 1.2.3
   YQ_VERSION: 4.44.3
+  R2_BUCKET: nerdingoutwithviktor-storage
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -43,7 +44,7 @@ jobs:
         run: |
           cat podcast_feed.xml | ./xq
 
-      - uses: actions/upload-artifact@v2
+      - uses: actions/upload-artifact@v4
         with:
           name: podcast_feed.xml
           path: podcast_feed.xml
@@ -82,7 +83,7 @@ jobs:
         run: |
           cat podcast_feed_audio.xml | ./xq
 
-      - uses: actions/upload-artifact@v2
+      - uses: actions/upload-artifact@v4
         with:
           name: podcast_feed_audio.xml
           path: podcast_feed_audio.xml
@@ -138,7 +139,7 @@ jobs:
         run: |
           for file in *.mp3; do
             if [ -f "$file" ]; then
-              ./mc cp "$file" r2-nowv/nerdingoutwithviktor-storage/
+              ./mc cp "$file" r2-nowv/${R2_BUCKET}/
             fi
           done
 
@@ -149,7 +150,7 @@ jobs:
     - build-audio-feed
     if: github.ref == 'refs/heads/master'
     steps:
-      - uses: actions/download-artifact@v2
+      - uses: actions/download-artifact@v4
 
       - name: Install mc
         run: |
@@ -164,7 +165,7 @@ jobs:
         run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
 
       - name: Copy podcast feed
-        run: ./mc cp podcast_feed.xml/podcast_feed.xml r2-nowv/nerdingoutwithviktor-storage/
+        run: ./mc cp podcast_feed.xml/podcast_feed.xml r2-nowv/${R2_BUCKET}/
 
       - name: Copy audio podcast
-        run: ./mc cp podcast_feed_audio.xml/podcast_feed_audio.xml r2-nowv/nerdingoutwithviktor-storage/
+        run: ./mc cp podcast_feed_audio.xml/podcast_feed_audio.xml r2-nowv/${R2_BUCKET}/
