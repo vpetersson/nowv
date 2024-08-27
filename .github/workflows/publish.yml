@@ -152,7 +152,7 @@ jobs:
       - uses: actions/download-artifact@v2
 
       - name: debug
-        run: find . -iname *.xml
+        run: find . -iname "*.xml"
 
       - name: Install mc
         run: |
