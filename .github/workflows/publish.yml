@@ -151,9 +151,6 @@ jobs:
     steps:
       - uses: actions/download-artifact@v2
 
-      - name: debug
-        run: find . -iname "*.xml"
-
       - name: Install mc
         run: |
           wget -q https://dl.min.io/client/mc/release/linux-amd64/mc
@@ -167,7 +164,7 @@ jobs:
         run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
 
       - name: Copy podcast feed
-        run: ./mc cp podcast_feed.xml  r2-nowv/nerdingoutwithviktor-storage/
+        run: ./mc cp podcast_feed.xml/podcast_feed.xml r2-nowv/nerdingoutwithviktor-storage/
 
       - name: Copy audio podcast
-        run: ./mc cp podcast_feed_audio.xml  r2-nowv/nerdingoutwithviktor-storage/
+        run: ./mc cp podcast_feed_audio.xml/podcast_feed_audio.xml r2-nowv/nerdingoutwithviktor-storage/
