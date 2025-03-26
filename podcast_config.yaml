@@ -463,4 +463,20 @@ episodes:
     episode: 5
     season: 2
     episode_type: "full"
+  - title: "Europe's Battle for Tech Sovereignty: Why OpenStack Matters"
+    description: |
+      In this episode of "Nerding Out with Viktor," I'm joined by Johan Christenson, founder of Cleura, to dig into one of the most critical questions facing European tech today: how do we build a sovereign cloud that can actually compete?
+
+      Johan brings decades of experience in open infrastructure and a front-row seat to the evolution of cloud computing. We talk about why Europe still leans so heavily on U.S. cloud platforms, and the real-world risks that come with that dependency whether it's pricing, control, or strategic leverage.
+
+      We get into the friction points that keep Europe from moving faster: outdated procurement practices, broken incentive structures, and the lack of deep technical understanding inside policymaking circles. Johan also shares what it's been like building on OpenStack from the early days, and what Cleura has learned about scaling sovereign infrastructure in a space dominated by hyperscalers.
+
+      I really enjoyed diving into how cloud-native tools like Kubernetes can unlock more flexibility and how standardization could help level the playing field for smaller providers. We also touch on the limitations of regulation when enforcement is missing, and why alignment between government goals and operational behavior is long overdue.
+
+      Whether you're in cloud infrastructure, policy, or just curious about how Europe can chart its own course, this one's packed with insight.
+    publication_date: "2025-03-28T00:15:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S02E06.mp4"
+    episode: 6
+    season: 2
+    episode_type: "full"
 
