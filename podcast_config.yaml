@@ -2,24 +2,23 @@
 metadata:
   title: Nerding Out With Viktor
   description: |
-    Welcome to Nerding Out With Viktor, a podcast at the intersection of tech innovation and entrepreneurial expertise! Hosted by Viktor, a proud nerd and seasoned entrepreneur, this show is a deep dive into the exciting world of technology. Viktor started his entrepreneurial journey during his time in Silicon Valley with YippieMove, a groundbreaking email migration service, and continued with the creation of Blotter, a highly successful macOS productivity app.
+    Nerding Out With Viktor is a podcast about tech, startups, and everything in between. Hosted by Viktor, a lifelong nerd and seasoned entrepreneur, the show features real conversations with builders, hackers, and technologists.
 
-    A vanguard in remote work, Viktor has been skillfully managing remote teams for over a decade, demonstrating visionary leadership ahead of its wider adoption. His career is marked by a consistent knack for identifying and leveraging untapped tech opportunities.
+    Viktor got his start in Silicon Valley with YippieMove, an early email migration tool, and later created Blotter, a top-ranked productivity app for macOS. He now runs Screenly — the first developer-friendly digital signage platform — and built its open-source sibling, Anthias. He's also been leading remote teams for over a decade, long before it became the norm.
 
-    Screenly, a venture Viktor bootstrapped, stands at the pinnacle of his achievements. It's the world's first developer-friendly digital signage solution, and its flagship product now powers over 10,000 screens globally. In addition, Viktor's innovative streak led to the development of Anthias, a leading open-source digital signage solution, underscoring his role as an industry innovator.
+    Each episode explores topics like AI, software, cybersecurity, hardware, and the messy reality of building and scaling products. With a no-fluff, straight-talking approach, Nerding Out With Viktor is perfect for anyone who enjoys smart, technical conversations without the hype.
 
-    In Nerding Out With Viktor, listeners are treated to rich discussions with tech experts in areas such as AI, software development, cybersecurity, and hardware advancements. Viktor's unique experiences, honed in Silicon Valley and through his entrepreneurial ventures, provide a compelling backdrop for these insightful conversations, making complex tech topics accessible and engaging.
-    Perfect for tech enthusiasts, budding entrepreneurs, or anyone curious about the tech landscape's future, "Nerding Out with Viktor" is the ultimate podcast for insightful, thought-provoking discussions. Join Viktor as he delves into conversations with the minds shaping our technological world.
-
-    Subscribe to Nerding Out With Viktor and join a community where deep nerdiness and entrepreneurial insight blend in exciting dialogues.
+    Subscribe to join the ride.
   language: en-us
   link: https://vpetersson.com/podcast/
-  itunes_image: https://podcast.nerdingoutwithviktor.com/logo.jpeg
-  itunes_category: Technology
-  itunes_explicit: false
-  itunes_author: Viktor Petersson
-  itunes_email: hello@nerdingoutwithviktor.com
+  image: https://podcast.nerdingoutwithviktor.com/logo.jpeg
+  category: Technology
+  explicit: false
+  author: Viktor Petersson
+  email: hello@nerdingoutwithviktor.com
   rss_feed_url: https://podcast.nerdingoutwithviktor.com/podcast_feed.xml
+  copyright: Viktor Petersson
+  podcast_guid: 66e26b48-289d-5de9-b0f3-035d4f035384
 
 episodes:
   - title: "Welcome to 'Nerding Out With Viktor' - Episode 1 - Premieres January 1, 2024"
@@ -45,6 +44,7 @@ episodes:
       With Andy's expertise at the forefront, this episode is a must-listen for cybersecurity professionals and IT enthusiasts looking to stay up-to-date with the latest trends and practices in digital security. Tune in to gain valuable insights from Andy Martin and ControlPlane!
     publication_date: "2024-01-01T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E01.mp4"
+    link: "https://vpetersson.com/podcast/S01E01.html"
     episode: 1
     season: 1
     episode_type: "full"
@@ -57,10 +57,10 @@ episodes:
       Tune in to learn about emerging trends in observability, including the role of eBPF in Prometheus, integration with OpenTelemetry, and the evolution of the OpenMetrics project. This episode is a must-listen for anyone interested in monitoring systems, observability, and the future of IT operations management.
     publication_date: "2024-01-15T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E02.mp4"
+    link: "https://vpetersson.com/podcast/S01E02.html"
     episode: 2
     season: 1
     episode_type: "full"
-
   - title: "Nerding out about Nix and NixOS with Jon Seager, Canonical"
     description: |
       In this electrifying episode of "Nerding Out with Viktor," join Viktor as he delves into the fascinating world of Nix with Jon from Canonical. As VP of Enterprise Engineering, Jon brings a treasure trove of experience in Linux distributions and automation tools like JuJu and charms. Together, they dive into the realm of Nix, highlighting its prowess as both a functional programming language and robust package manager.
@@ -77,10 +77,10 @@ episodes:
       This episode is an unmissable treat for tech aficionados seeking to harness the future of system management and software development. Viktor and Jon take listeners on a riveting journey into the heart of Nix, making it an exhilarating exploration for anyone looking to dive into the world of Nix with expert guidance from Jon's expertise.
     publication_date: "2024-01-29T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E03.mp4"
+    link: "https://vpetersson.com/podcast/S01E03.html"
     episode: 3
     season: 1
     episode_type: "full"
-
   - title: "Exploring the C2PA Standard with Dom Guinard from Digimarc"
     description: |
       Join Viktor on this fascinating episode of "Nerding Out with Viktor" as he dives into the world of digital content standards with special guest Dom Guinard from Digimarc. In this engaging conversation, you'll gain insights into the latest developments in generative AI and its impact on digital content. Explore the intricacies of C2PA (Coalition for Content Provenance and Authenticity), a standard that's making waves in the industry.
@@ -106,10 +106,10 @@ episodes:
       * [Digimarc's C2PA Chrome Extension](https://chromewebstore.google.com/detail/c2pa-content-credentials/mjkaocdlpjmphfkjndocehcdhbigaafp?hl=en&pli=1)
     publication_date: "2024-02-13T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E04.mp4"
+    link: "https://vpetersson.com/podcast/S01E04.html"
     episode: 4
     season: 1
     episode_type: "full"
-
   - title: "A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
     description: |
       On this episode of Nerding Out with Viktor, Chris Fabian, co-founder of Giga, joins host Viktor Petersson for a fascinating conversation about connecting every school in the world to the internet. With his impressive background in establishing internet service providers in East Africa and innovating at UNICEF, Chris brings a wealth of expertise to the table. As they geek out on tech, they explore the critical need for digital connectivity, particularly in emerging markets where 70% of schools are disconnected from the internet.
@@ -117,15 +117,16 @@ episodes:
       Viktor and Chris delve into the economic and educational impact of school connectivity, highlighting the potential for increased schooling years and GDP per capita. They also discuss the role of blockchain technology in Giga's approach, envisioning schools as nodes in a decentralized network that can facilitate not only educational but also financial services. With Chris's unique perspective on open-access and fair pricing, they tackle regulatory challenges and technological advancements in the telecom industry. This conversation is a must-listen for anyone interested in education, innovation, and global good – tune in to Nerding Out with Viktor!
     publication_date: "2024-02-26T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E05.mp4"
+    link: "https://vpetersson.com/podcast/S01E05.html"
     episode: 5
     season: 1
     episode_type: "full"
-
   - title: "The Future of 5G and 4G: A Deep Dive with Guillaume Belanger"
     description: |
       In this engaging episode of Nerding Out with Viktor, renowned tech expert Guillaume Belanger from Canonical joins the conversation to delve into the fascinating world of 5G and 4G technologies. As an industry insider with a wealth of knowledge, Guillaume sheds light on the transformative potential of open-source solutions in revolutionizing the telecom sector. Specifically, he discusses the game-changing projects like Magma and SD-Core, and how e-SIMs are poised to disrupt traditional network management. Viktor and Guillaume also explore the intriguing possibility of 5G becoming the new Wi-Fi standard, and dive into the technical nuances of private 5G networks, including software-defined networking and regulatory considerations. With Guillaume's expert insights, listeners will gain a deeper understanding of the emerging trends in telecom and the crucial role that tech giants like Google and Amazon are playing in shaping the industry landscape. This conversation is a must-listen for anyone looking to stay ahead of the curve in the rapidly evolving world of 5G and 4G technologies.
     publication_date: "2024-03-11T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E06.mp4"
+    link: "https://vpetersson.com/podcast/S01E06.html"
     episode: 6
     season: 1
     episode_type: "full"
@@ -145,6 +146,7 @@ episodes:
       * Utilize [goswid](https://github.com/9elements/goswid), a tool for generating Software Bill of Materials (SBOM) within coreboot, ensuring firmware transparency and integrity.
     publication_date: "2024-03-25T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E07.mp4"
+    link: "https://vpetersson.com/podcast/S01E07.html"
     episode: 7
     season: 1
     episode_type: "full"
@@ -157,6 +159,7 @@ episodes:
       Simon invites listeners to explore Kin further, encourages engineers to join their team, and invites interested individuals to sign up for Kin's beta. This thought-provoking conversation offers a unique blend of industry insights, innovative ideas, and expertise in AI and privacy.
     publication_date: "2024-04-08T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E08.mp4"
+    link: "https://vpetersson.com/podcast/S01E08.html"
     episode: 8
     season: 1
     episode_type: "full"
@@ -167,6 +170,7 @@ episodes:
       The conversation shines a light on the importance of OpenSSF within the Linux Foundation, highlighting Atsign's adoption of scorecards as a testament to their commitment to security. They also delve into the challenges and solutions surrounding dependency management, the shift towards secure coding practices, and the broader implications for the tech industry. This episode is packed with expert advice, strategic insights, and practical takeaways on ensuring security in open-source projects and beyond. As Viktor engages in conversation with Chris, listeners will gain a deeper understanding of the cutting-edge strategies being implemented by Atsign and the wider tech community.
     publication_date: "2024-04-22T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E09.mp4"
+    link: "https://vpetersson.com/podcast/S01E09.html"
     episode: 9
     season: 1
     episode_type: "full"
@@ -177,6 +181,7 @@ episodes:
       Together, they discuss the challenges and triumphs of developing fwupd and the Linux Vendor Firmware Service (LVFS), services that have transformed how firmware updates are deployed and managed across millions of devices. Viktor's conversation with Richard and Mario offers invaluable insights into a crucial aspect of modern computing, making this episode a must-listen for tech enthusiasts, developers, and anyone curious about the backend of their device's updates.
     publication_date: "2024-05-06T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E10.mp4"
+    link: "https://vpetersson.com/podcast/S01E10.html"
     episode: 10
     season: 1
     episode_type: "full"
@@ -189,6 +194,7 @@ episodes:
       This episode is a must-listen for anyone interested in kernel programming, cybersecurity, and compliance. With Liz's expertise as a renowned security geek and open source advocate, listeners will gain valuable insights into the transformative potential of eBPF and its future implications for the tech industry.
     publication_date: "2024-05-20T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E11.mp4"
+    link: "https://vpetersson.com/podcast/S01E11.html"
     episode: 11
     season: 1
     episode_type: "full"
@@ -197,6 +203,7 @@ episodes:
       In this captivating episode of "Nerding Out with Viktor," Viktor engages in a thought-provoking conversation with Eben Upton, the visionary behind Raspberry Pi. As they delve into the inspiring story of Raspberry Pi's evolution from an educational tool to its significant impact on various industries, including digital signage solutions like Screenly. Viktor and Eben explore pressing issues such as SD card durability and the intriguing potential of RISC-V in Raspberry Pi platforms. This conversation offers valuable insights for tech enthusiasts, educators, and industry professionals looking to understand the intersection of technology, education, and business innovation. Eben's expertise provides a unique perspective on the transformative impact of Raspberry Pi, making this episode a must-listen for those interested in the latest technological advancements. With Viktor's signature conversational style, listeners will be treated to an engaging and informative discussion that is sure to spark their curiosity.
     publication_date: "2024-06-03T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E12.mp4"
+    link: "https://vpetersson.com/podcast/S01E12.html"
     episode: 12
     season: 1
     episode_type: "full"
@@ -209,6 +216,7 @@ episodes:
       Whether you're a seasoned Linux enthusiast or simply curious about the intersection of technology and business, this conversation offers something for everyone. Tune in to discover the stories and strategies behind one of the leading figures in tech today, and gain a deeper understanding of Mark's vision for the future of open source innovation.
     publication_date: "2024-06-17T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E13.mp4"
+    link: "https://vpetersson.com/podcast/S01E13.html"
     episode: 13
     season: 1
     episode_type: "full"
@@ -221,6 +229,7 @@ episodes:
       Christian shares his insights on the Open Source Firmware Foundation, its goals, and the importance of having a neutral ground for developing and promoting open-source firmware standards. He also expresses skepticism about AI integration in firmware, raising concerns about potential security risks. Don't miss this insightful episode with Christian Walter, perfect for firmware developers, security professionals, or tech enthusiasts looking to stay ahead in the world of firmware and hardware security.
     publication_date: "2024-07-01T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E14.mp4"
+    link: "https://vpetersson.com/podcast/S01E14.html"
     episode: 14
     season: 1
     episode_type: "full"
@@ -233,6 +242,7 @@ episodes:
       As the conversation unfolds, Bryan highlights the economic and practical benefits of owning infrastructure versus renting it from public cloud providers, making a compelling case for modern, scalable, and efficient computing solutions that can be deployed both in the cloud and on-premises. Join Viktor and Bryan as they nerd out over the evolution of computing technology and the future of cloud infrastructure, featuring one of the industry's leading innovators.
     publication_date: "2024-07-15T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E15.mp4"
+    link: "https://vpetersson.com/podcast/S01E15.html"
     episode: 15
     season: 1
     episode_type: "full"
@@ -247,6 +257,7 @@ episodes:
       Viktor's conversation with Allan provides practical advice for organizations starting their SBOM journey, offering a unique perspective on securing software supply chains and enhancing transparency in software development. Join us to discover the importance of SBOMs in today's cybersecurity landscape and how they can be leveraged for better software security.
     publication_date: "2024-07-29T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E16.mp4"
+    link: "https://vpetersson.com/podcast/S01E16.html"
     episode: 16
     season: 1
     episode_type: "full"
