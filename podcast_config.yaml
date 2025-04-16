@@ -48,10 +48,10 @@ episodes:
     episode: 1
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E01.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E01.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Nerding out about Prometheus and observability with Julius Volz, PromLabs/Prometheus"
     description: |
       In this episode of **Nerding Out with Viktor**, host **Viktor Petersson** dives deep into the world of observability with special guest **Julius Volz**, co-founder of Prometheus and founder of PromLab. As they geek out over monitoring systems, Julius shares his expertise on the technical aspects of Prometheus, including its dimensional data model, query language (PromQL), and efficient handling of time series data.
@@ -65,10 +65,10 @@ episodes:
     episode: 2
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E02.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E02.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Nerding out about Nix and NixOS with Jon Seager, Canonical"
     description: |
       In this electrifying episode of "Nerding Out with Viktor," join Viktor as he delves into the fascinating world of Nix with Jon from Canonical. As VP of Enterprise Engineering, Jon brings a treasure trove of experience in Linux distributions and automation tools like JuJu and charms. Together, they dive into the realm of Nix, highlighting its prowess as both a functional programming language and robust package manager.
@@ -89,10 +89,10 @@ episodes:
     episode: 3
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E03.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E03.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Exploring the C2PA Standard with Dom Guinard from Digimarc"
     description: |
       Join Viktor on this fascinating episode of "Nerding Out with Viktor" as he dives into the world of digital content standards with special guest Dom Guinard from Digimarc. In this engaging conversation, you'll gain insights into the latest developments in generative AI and its impact on digital content. Explore the intricacies of C2PA (Coalition for Content Provenance and Authenticity), a standard that's making waves in the industry.
@@ -122,10 +122,10 @@ episodes:
     episode: 4
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E04.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E04.json"
+        type: "application/json"
+        language: "en-us"
   - title: "A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
     description: |
       On this episode of Nerding Out with Viktor, Chris Fabian, co-founder of Giga, joins host Viktor Petersson for a fascinating conversation about connecting every school in the world to the internet. With his impressive background in establishing internet service providers in East Africa and innovating at UNICEF, Chris brings a wealth of expertise to the table. As they geek out on tech, they explore the critical need for digital connectivity, particularly in emerging markets where 70% of schools are disconnected from the internet.
@@ -137,10 +137,10 @@ episodes:
     episode: 5
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E05.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E05.json"
+        type: "application/json"
+        language: "en-us"
   - title: "The Future of 5G and 4G: A Deep Dive with Guillaume Belanger"
     description: |
       In this engaging episode of Nerding Out with Viktor, renowned tech expert Guillaume Belanger from Canonical joins the conversation to delve into the fascinating world of 5G and 4G technologies. As an industry insider with a wealth of knowledge, Guillaume sheds light on the transformative potential of open-source solutions in revolutionizing the telecom sector. Specifically, he discusses the game-changing projects like Magma and SD-Core, and how e-SIMs are poised to disrupt traditional network management. Viktor and Guillaume also explore the intriguing possibility of 5G becoming the new Wi-Fi standard, and dive into the technical nuances of private 5G networks, including software-defined networking and regulatory considerations. With Guillaume's expert insights, listeners will gain a deeper understanding of the emerging trends in telecom and the crucial role that tech giants like Google and Amazon are playing in shaping the industry landscape. This conversation is a must-listen for anyone looking to stay ahead of the curve in the rapidly evolving world of 5G and 4G technologies.
@@ -150,10 +150,10 @@ episodes:
     episode: 6
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E06.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E06.json"
+        type: "application/json"
+        language: "en-us"
   - title: "coreboot Uncovered: BIOS Security, Supply Chain, and Vulnerabilities with Matt DeVillier and David Hendricks"
     description: |
       In this episode of "Nerding Out with Viktor," join Viktor as he delves into the world of coreboot, an open-source BIOS technology, alongside esteemed guests Matt DeVillier (Mr. Chromebox) and David Hendricks. Together, they explore the intricacies of coreboot, its applications in Chromebooks and server environments, and its significance in securing firmware through Secure Boot.
@@ -174,10 +174,10 @@ episodes:
     episode: 7
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E07.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E07.json"
+        type: "application/json"
+        language: "en-us"
   - title: "The Future of Personal AI and Privacy: A Deep Dive with Kin Co-Founder Simon Westh Henriksen"
     description: |
       In this episode of "Nerding Out with Viktor," Viktor engages in a captivating conversation with Simon Westh Henriksen, co-founder of Kin (mykin.ai), a pioneering company merging AI, machine learning, and digital privacy. As they delve into Web3 and data sovereignty, Simon emphasizes the significance of individual ownership and control over digital data. He shares his entrepreneurial journey, from software engineering to tech startups, highlighting experiences in various industries and lessons learned during the COVID-19 pandemic.
@@ -191,10 +191,10 @@ episodes:
     episode: 8
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E08.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E08.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Mastering OpenSSF Scorecards & SBOMs with Chris Swan"
     description: |
       Join Viktor Petersson on this episode of Nerding Out with Viktor as he dives into the world of open source security with guest Chris Swan, a seasoned engineer at Atsign. Together, they explore the critical role of SBOMs (Software Bill of Materials) and OpenSSF Scorecards in securing software and promoting transparency. Chris shares his expertise on how Atsign harnesses these tools to safeguard their networking platform and build trust with users.
@@ -206,10 +206,10 @@ episodes:
     episode: 9
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E09.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E09.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Revolutionizing Firmware Updates in Linux: A Deep Dive with Experts"
     description: |
       In this episode of "Nerding Out with Viktor," Richard Hughes from Red Hat and Mario Limonciello from AMD join host Viktor to dive into the world of firmware updates in the Linux ecosystem. With decades of experience in open-source, Richard shares his journey from creating essential tools like PackageKit to spearheading firmware update solutions through the fwupd project. Mario, with a rich background in enabling Linux on various devices, sheds light on the collaboration that led to significant advancements in firmware updates for Linux.
@@ -221,10 +221,10 @@ episodes:
     episode: 10
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E10.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E10.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Demystifying eBPF with Liz Rice: A Deep Dive into Kernel Programming and Security"
     description: |
       In this enlightening episode of "Nerding Out with Viktor," esteemed guest Liz Rice shares her expertise on eBPF, a powerful kernel programming technology that's transforming the security and observability landscape. As a leading voice in the eBPF community, Liz offers insights into its evolution from a packet filtering tool to a dynamic kernel behavior modification solution. With real-world examples from companies like Netflix and Meta, she demonstrates eBPF's ability to handle massive scale operations and its impact on infrastructure.
@@ -238,10 +238,10 @@ episodes:
     episode: 11
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E11.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E11.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Transforming Tech with Eben Upton: Exploring Raspberry Pi's Global Impact from Education to Industry"
     description: |
       In this captivating episode of "Nerding Out with Viktor," Viktor engages in a thought-provoking conversation with Eben Upton, the visionary behind Raspberry Pi. As they delve into the inspiring story of Raspberry Pi's evolution from an educational tool to its significant impact on various industries, including digital signage solutions like Screenly. Viktor and Eben explore pressing issues such as SD card durability and the intriguing potential of RISC-V in Raspberry Pi platforms. This conversation offers valuable insights for tech enthusiasts, educators, and industry professionals looking to understand the intersection of technology, education, and business innovation. Eben's expertise provides a unique perspective on the transformative impact of Raspberry Pi, making this episode a must-listen for those interested in the latest technological advancements. With Viktor's signature conversational style, listeners will be treated to an engaging and informative discussion that is sure to spark their curiosity.
@@ -251,10 +251,10 @@ episodes:
     episode: 12
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E12.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E12.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Exploring the Depths of Linux and Open Source Innovation with Mark Shuttleworth"
     description: |
       In this episode of "Nerding Out with Viktor," join Viktor as he delves into the world of Linux and open source with Mark Shuttleworth, founder of Canonical and Ubuntu. This insightful conversation takes listeners on a journey through Mark's storied career, from pioneering space tourism to shaping the Linux ecosystem with Ubuntu.
@@ -268,10 +268,10 @@ episodes:
     episode: 13
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E13.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E13.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Unlocking Firmware Secrets with Christian Walter: BIOS Vulnerabilities & Security Insights"
     description: |
       In this captivating episode of Nerding Out with Viktor, Christian Walter from 9Elements shares his expertise on firmware and hardware security, diving deep into vulnerabilities, BIOS security, and open-source firmware advancements. As a leading expert in the field, Christian brings years of experience in IT security, hardware security, and firmware development to the conversation.
@@ -285,10 +285,10 @@ episodes:
     episode: 14
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E14.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E14.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Past, Present, and Future of Computing with Bryan Cantrill, CTO of Oxide Computer Company"
     description: |
       In this episode of "Nerding Out with Viktor," Bryan Cantrill, CTO and co-founder of Oxide Computer Company, joins Viktor Petersson for a thought-provoking conversation about the future of cloud infrastructure. Bryan shares his expertise on DTrace, a game-changing system monitoring tool he pioneered at Sun Microsystems, which emphasized observation over modification, ensuring minimal impact on system performance.
@@ -302,10 +302,10 @@ episodes:
     episode: 15
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E15.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E15.json"
+        type: "application/json"
+        language: "en-us"
   - title: "SBOMs and Cybersecurity: A Deep Dive with Allan Friedman"
     description: |
       On this episode of "Nerding Out with Viktor", we dive into the world of cybersecurity with special guest Allan. He shares his expertise on CISA, the civilian government's critical infrastructure defense and security agency, highlighting its role in safeguarding American society.
@@ -321,10 +321,10 @@ episodes:
     episode: 16
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E16.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E16.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Daniel Stenberg on Curl's Journey: From C64 Demos to Internet Transfers"
     description: |
       On this engaging episode of "Nerding Out with Viktor", Viktor sits down with Daniel Stenberg, founder of the widely adopted command-line tool Curl, to discuss his fascinating journey from early programming days on Commodore 64 and Amiga to creating a tool that has become indispensable for developers worldwide. Daniel shares insights into maintaining an open-source project for over 26 years, including the complexities of supporting various architectures and quirky operating systems like Windows. The conversation highlights Daniel's anecdotes about crazy support requests, the importance of community building, and reducing friction for contributors. He also delves into adopting new standards in Curl, backward compatibility, and security measures to prevent supply chain attacks. Additionally, Daniel shares his thoughts on open-source funding, sponsorships, and the challenges faced by maintainers. Join Viktor for this insightful discussion with a true pioneer in the open-source world, offering valuable takeaways for developers, open-source enthusiasts, and anyone interested in software development.
@@ -333,10 +333,10 @@ episodes:
     episode: 17
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E17.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E17.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Exploring the Future of AI: Luke Marsden Unveils Helix and the Open Source Revolution"
     description: |
       In this episode of "Nerding Out with Viktor," Viktor dives deep into the world of artificial intelligence with Luke Marsden, an AI expert and visionary behind Helix. The conversation explores the rapidly evolving landscape of large language models (LLMs), the impact of OpenAI's ChatGPT, and the rise of open-source AI alternatives. Luke sheds light on the current state of AI, discussing how companies like Meta, Google, and Microsoft are shaping the future.
@@ -349,10 +349,10 @@ episodes:
     episode: 18
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E18.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E18.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Unpacking Docker's Journey: Justin Cormack on DevOps, Containerization, and the Future of Wasm"
     description: |
       In this episode of "Nerding Out with Viktor," Justin shares his unique insights on the evolution of Docker, the containerization pioneer. He reminisces about the early days of the London DevOps scene and its significant role in shaping the global community. The conversation delves into Docker's origins, highlighting the challenges and rapid rise to prominence in the cloud-native ecosystem.
@@ -365,10 +365,10 @@ episodes:
     episode: 19
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E19.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E19.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Uncovering Firmware Security: A Deep Dive with Binarly's Philipp Deppenwiese"
     description: |
       In this episode of Nerding Out with Viktor, host Viktor Petersson sits down with Philipp Deppenwiese, Head of Solution Engineering at Binarly, to delve into the critical yet often overlooked world of firmware security. As they explore the unique challenges of firmware and BIOS, Viktor and Philipp shed light on the importance of transparency in the development process. The conversation takes a fascinating turn as they dive into Binarly's groundbreaking discoveries, including the infamous "Logo Fail" vulnerability that exposed critical flaws in BIOS boot logos.
@@ -381,10 +381,10 @@ episodes:
     episode: 20
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E20.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E20.json"
+        type: "application/json"
+        language: "en-us"
   - title: "RFID Hacking with Iceman: Exploring the Intricacies RFID Security"
     description: |
       In this episode of Nerding Out with Viktor, I sit down with Iceman, a well-known figure in the RFID hacking community. You might have caught one of his DEFCON talks, where he's done some groundbreaking work in RFID security. Today, we're diving deep into RFID technology, hacking techniques, and security vulnerabilities that many of us take for granted in everyday systems.
@@ -409,10 +409,10 @@ episodes:
     episode: 21
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E21.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E21.json"
+        type: "application/json"
+        language: "en-us"
   - title: "SBOMs, CycloneDX, and Software Security with Steve Springett"
     description: |
       In this episode of *Nerding Out With Viktor*, host Viktor Petersson sits down with Steve Springett, a leading figure in the world of Software Bill of Materials (SBOMs) and the primary maintainer of CycloneDX, to explore the evolving landscape of software security and SBOMs.
@@ -438,10 +438,10 @@ episodes:
     episode: 22
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E22.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E22.json"
+        type: "application/json"
+        language: "en-us"
   - title: "From Passwords to Passkeys: Exploring the Future of Authentication with Massi Gori"
     description: |
       In this enlightening episode of Nerding Out with Viktor, Viktor Petersson welcomes authentication expert Massi Gori to delve deep into the ever-evolving world of digital identity and security. Massi, a seasoned product manager at Canonical, brings over 17 years of experience in identity management, from foundational protocols like LDAP and Kerberos to the latest advancements in passkeys and zero-trust models.
@@ -460,10 +460,10 @@ episodes:
     episode: 23
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E23.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E23.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Hacking airplanes, ships and IoT devices with Ken Munro"
     description: |
       In this thrilling episode of *Nerding Out with Viktor*, host Viktor Petersson is joined by Ken Munro, a leading figure in cybersecurity and an expert in penetration testing. Together, they dive into the hidden world of aviation cybersecurity, shedding light on the challenges, discoveries, and unexpected vulnerabilities that exist within modern aircraft systems. With decades of experience and a passion for making aviation safer, Ken guides listeners through some of the most fascinating aspects of airplane hacking, responsible disclosures, and how his team tests aircraft security to uncover vulnerabilities.
@@ -484,10 +484,10 @@ episodes:
     episode: 24
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E24.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E24.json"
+        type: "application/json"
+        language: "en-us"
   - title: "All things ZFS and FreeBSD with Allan Jude"
     description: |
       In a captivating deep dive into the world of advanced storage systems, Viktor welcomes ZFS expert and FreeBSD developer Allan Jude to explore the intricate landscape of modern filesystem architecture. This episode of Nerding Out with Viktor peels back the layers of enterprise storage solutions, offering listeners a masterclass in both theoretical foundations and practical implementations.
@@ -504,10 +504,10 @@ episodes:
     episode: 25
     season: 1
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S01E25.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S01E25.json"
+        type: "application/json"
+        language: "en-us"
   - title: "A deep dive into the SBOM format SPDX with Kate Stewart and Gary O'Neall"
     description: |
       In this episode of "Nerding Out with Viktor," Kate Stewart from the Linux Foundation and Gary O'Neall, a long-time SPDX contributor, join Viktor to explore the evolution and impact of SPDX (Systems Package Data Exchange) in software transparency. The conversation traces SPDX's journey from its origins in license compliance to its current pivotal role in security and vulnerability tracking, revealing how this open standard is shaping modern software development practices.
@@ -522,10 +522,10 @@ episodes:
     episode: 1
     season: 2
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S02E01.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E01.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Pentesting 101: Hacking Legally with Warren Houghton"
     description: |
       In this episode of "Nerding Out with Viktor," Warren Houghton from Pentest Partners joins Viktor to explore the fascinating world of professional penetration testing. As they delve into the intricacies of "legal hacking," Warren shares invaluable insights into the methodologies, tools, and best practices that define ethical hacking in today's cybersecurity landscape.
@@ -540,10 +540,10 @@ episodes:
     episode: 2
     season: 2
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S02E02.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E02.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Dustin Kirkland on Chainguard, Zero-CVE Containers, and Supply Chain Security"
     description: |
       In this episode of *Nerding Out with Viktor*, host Viktor Petersson sits down with Dustin Kirkland from Chainguard for an illuminating discussion on modern supply chain security and container hardening. Drawing from his rich experience across tech giants like IBM, Red Hat, Canonical, and Google, Dustin shares invaluable insights into the evolution of container security and the critical importance of maintaining secure infrastructure.
@@ -560,10 +560,10 @@ episodes:
     episode: 3
     season: 2
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S02E03.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E03.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Balena, IoT Security, and the Future of Connected Devices"
     description: |
       Join host Viktor Petersson as he sits down with Marc Pous of Balena to explore the ever-evolving world of IoT, from remote management and fleet updates to security legislation and software bills of materials (SBOMs). Marc reveals how Balena pioneered container-based deployments on devices like Raspberry Pi, explains why over-the-air (OTA) updates are critical for any hardware project, and offers insights into upcoming regulations such as the Cyber Resilience Act (CRA). Discover why IoT is quickly becoming "just connected products," how businesses can adapt to this new era, and why it's time to rethink everything from SD cards to DevOps workflows. Whether you're an IoT veteran or curious about the future of connected tech, this episode offers a deep dive into managing devices at scale and keeping them secure.
@@ -572,10 +572,10 @@ episodes:
     episode: 4
     season: 2
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S02E04.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E04.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Physical Pen Testing Secrets: Covert Building Infiltration Explained"
     description: |
       In this episode of "Nerding Out with Viktor," Warren Houghton returns to pull back the curtain on the covert world of physical penetration testing. As a seasoned security expert from Pentest Partners, Warren shares his extensive experience in breaching physical security measures, offering listeners a rare glimpse into the methodologies and techniques used by professional security testers.
@@ -590,10 +590,10 @@ episodes:
     episode: 5
     season: 2
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S02E05.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E05.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Europe's Battle for Tech Sovereignty: Why OpenStack Matters"
     description: |
       In this episode of "Nerding Out with Viktor," I'm joined by Johan Christenson, founder of Cleura, to dig into one of the most critical questions facing European tech today: how do we build a sovereign cloud that can actually compete?
@@ -610,10 +610,10 @@ episodes:
     episode: 6
     season: 2
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S02E06.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E06.json"
+        type: "application/json"
+        language: "en-us"
   - title: "Reimagining CI/CD and Engineering Culture at Scale with Vlad A. Ionescu from Earthly"
     description: |
       In this episode of "Nerding Out with Viktor," host Viktor Petersson is joined by Vlad A Ionescu, founder and CEO of Earthly, to explore the realities of modern CI/CD pipelines, why developer experience remains fragmented, and how platform and security teams can work more effectively across organizations.
@@ -632,8 +632,8 @@ episodes:
     episode: 7
     season: 2
     episode_type: "full"
-    transcript:
-      url: "https://vpetersson.com/transcript/S02E07.json"
-      type: "application/json"
-      language: "en-us"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E07.json"
+        type: "application/json"
+        language: "en-us"
 
