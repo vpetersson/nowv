@@ -686,3 +686,19 @@ episodes:
       - url: "https://vpetersson.com/transcript/S02E10.json"
         type: "application/json"
         language: "en-us"
+  - title: "The Systems Behind Managing High-Performing Remote Teams with Jon Seager"
+    description: |
+      In this episode of Nerding Out with Viktor, host Viktor Petersson welcomes back Jon Seager, VP of Engineering at Canonical, for a candid conversation about managing remote teams.
+      They explore how Canonical structures its fully distributed engineering org, why hybrid meetings rarely work, and how to build systems that support clarity, autonomy, and actual output.
+      With Jon's experience scaling teams at Canonical and Viktor's 15+ years of running distributed organizations, this episode offers a clear, practical view of what makes remote teams succeed.
+      Topics include performance frameworks, calendar ownership, documentation debt, onboarding traps, and hiring in the age of AI.
+      This is a must-listen for engineering leaders, remote managers, and anyone serious about scaling remote teams.
+    publication_date: "2025-06-04T00:14:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S02E11.mp4"
+    episode: 11
+    season: 2
+    episode_type: "full"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E11.json"
+        type: "application/json"
+        language: "en-us"
