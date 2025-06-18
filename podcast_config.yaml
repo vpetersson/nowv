@@ -702,3 +702,17 @@ episodes:
       - url: "https://vpetersson.com/transcript/S02E11.json"
         type: "application/json"
         language: "en-us"
+  - title: "Inside System76: Building Open Hardware and a Linux-First Future"
+    description: |
+      In this episode of Nerding Out with Viktor, Viktor Petersson sits down with Carl Richell, founder and CEO of System76, to unpack how a small Linux-focused hardware company grew into a full-stack open source innovator.
+      They explore System76's journey from shipping Ubuntu laptops to designing open firmware, building a factory, and launching their own desktop environment, Cosmic. Carl shares hard-earned lessons on supply chain trust, hardware enablement, and why openness, done right, can scale.
+      If you're into Linux, open hardware, or building products that last, this one's for you.
+    publication_date: "2025-06-18T00:00:00"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S02E12.mp4"
+    episode: 12
+    season: 2
+    episode_type: "full"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E12.json"
+        type: "application/json"
+        language: "en-us"
