@@ -330,6 +330,7 @@ episodes:
       On this engaging episode of "Nerding Out with Viktor", Viktor sits down with Daniel Stenberg, founder of the widely adopted command-line tool Curl, to discuss his fascinating journey from early programming days on Commodore 64 and Amiga to creating a tool that has become indispensable for developers worldwide. Daniel shares insights into maintaining an open-source project for over 26 years, including the complexities of supporting various architectures and quirky operating systems like Windows. The conversation highlights Daniel's anecdotes about crazy support requests, the importance of community building, and reducing friction for contributors. He also delves into adopting new standards in Curl, backward compatibility, and security measures to prevent supply chain attacks. Additionally, Daniel shares his thoughts on open-source funding, sponsorships, and the challenges faced by maintainers. Join Viktor for this insightful discussion with a true pioneer in the open-source world, offering valuable takeaways for developers, open-source enthusiasts, and anyone interested in software development.
     publication_date: "2024-08-12T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E17.mp4"
+    link: "https://vpetersson.com/podcast/S01E17.html"
     episode: 17
     season: 1
     episode_type: "full"
@@ -346,6 +347,7 @@ episodes:
       Throughout the episode, Luke shares practical insights into how businesses can leverage AI to drive innovation, from automating routine tasks to providing personalized recommendations. With a mix of technical depth and real-world examples, this episode offers a unique perspective on the future of AI, making it a must-listen for tech enthusiasts and industry professionals alike.
     publication_date: "2024-08-26T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E18.mp4"
+    link: "https://vpetersson.com/podcast/S01E18.html"
     episode: 18
     season: 1
     episode_type: "full"
@@ -362,6 +364,7 @@ episodes:
       The discussion also touches on the controversy surrounding Docker Desktop's pricing changes and the ongoing efforts to optimize Docker Hub's infrastructure. Additionally, Justin explores Docker Scout's role in generating SBOMs (Software Bill of Materials) and its potential for enhancing security through real-time vulnerability alerts. As Docker continues to innovate, this conversation highlights the company's focus on empowering developers while addressing practical challenges in running software at scale.
     publication_date: "2024-09-09T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E19.mp4"
+    link: "https://vpetersson.com/podcast/S01E19.html"
     episode: 19
     season: 1
     episode_type: "full"
@@ -378,6 +381,7 @@ episodes:
       Don't miss out on this deep dive into firmware security - hit play now! For more information, check out Binarly's RISK Service at [risk.binarly.io](https://risk.binarly.io), the Open Source Firmware Conference at [osfc.io](https://osfc.io), and the SBCTL Tool for Secure Boot on GitHub.
     publication_date: "2024-09-23T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E20.mp4"
+    link: "https://vpetersson.com/podcast/S01E20.html"
     episode: 20
     season: 1
     episode_type: "full"
@@ -406,6 +410,7 @@ episodes:
       So, whether you're here to learn about RFID technology, interested in ethical hacking, or just love getting nerdy about tech, this episode is packed with great information and stories from one of the top minds in RFID hacking.
     publication_date: "2024-10-07T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E21.mp4"
+    link: "https://vpetersson.com/podcast/S01E21.html"
     episode: 21
     season: 1
     episode_type: "full"
@@ -435,6 +440,7 @@ episodes:
       Check out **sbomify** at [sbomify.com](https://www.sbomify.com) for a tool that simplifies SBOM generation and management!
     publication_date: "2024-10-21T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E22.mp4"
+    link: "https://vpetersson.com/podcast/S01E22.html"
     episode: 22
     season: 1
     episode_type: "full"
@@ -457,6 +463,7 @@ episodes:
       This episode is a must-listen for tech enthusiasts and professionals alike, offering a thorough understanding of where digital identity is headed and what companies can do to stay ahead in securing user access.
     publication_date: "2024-11-04T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E23.mp4"
+    link: "https://vpetersson.com/podcast/S01E23.html"
     episode: 23
     season: 1
     episode_type: "full"
@@ -481,6 +488,7 @@ episodes:
       For anyone fascinated by cybersecurity, aviation, or the hidden challenges of keeping the skies secure, this episode of *Nerding Out with Viktor* is an eye-opening deep dive into a world that affects millions of passengers daily. Ken Munro's expertise, combined with Viktor's curiosity and insights, makes for a compelling and informative conversation that reveals both the resilience and the risks of modern aviation systems. Don't miss this must-listen episode on the cutting edge of cybersecurity and aviation.
     publication_date: "2024-11-18T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E24.mp4"
+    link: "https://vpetersson.com/podcast/S01E24.html"
     episode: 24
     season: 1
     episode_type: "full"
@@ -501,6 +509,7 @@ episodes:
       What sets this episode apart is Allan's remarkable ability to convey complex technical concepts with clarity and precision, making advanced topics accessible without sacrificing technical depth. Whether you're managing enterprise storage infrastructure, developing system-level software, or simply passionate about cutting-edge filesystem technology, this conversation offers invaluable insights into the present and future of storage solutions. Allan's expertise, combined with Viktor's engaging interview style, creates a compelling narrative that bridges theoretical knowledge with practical application in the ever-evolving landscape of enterprise storage and operating systems.
     publication_date: "2024-12-02T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S01E25.mp4"
+    link: "https://vpetersson.com/podcast/S01E25.html"
     episode: 25
     season: 1
     episode_type: "full"
@@ -519,6 +528,7 @@ episodes:
       Viktor, Kate, and Gary examine the growing regulatory requirements surrounding SBOMs, particularly in safety-critical systems, and how SPDX 3.0 is being designed to meet these demands while supporting modern CI/CD pipelines. The conversation illuminates the technical considerations behind maintaining compatibility with existing tools while expanding functionality for new use cases. As an open, community-driven project, SPDX continues to evolve with industry needs, offering solutions for compliance, security vulnerabilities, and supply chain transparency in modern software development workflows.
     publication_date: "2025-01-17T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E01.mp4"
+    link: "https://vpetersson.com/podcast/S02E01.html"
     episode: 1
     season: 2
     episode_type: "full"
@@ -537,6 +547,7 @@ episodes:
       The episode also serves as a valuable resource for aspiring cybersecurity professionals, with Warren offering guidance on certifications, practical experience, and developing the investigative mindset necessary for success in the field. The discussion concludes with a preview of physical security testing, highlighting how the principles of penetration testing extend beyond the digital realm to encompass physical security controls and access systems.
     publication_date: "2025-01-31T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E02.mp4"
+    link: "https://vpetersson.com/podcast/S02E02.html"
     episode: 2
     season: 2
     episode_type: "full"
@@ -557,6 +568,7 @@ episodes:
       Whether you're a security professional, container enthusiast, or technology leader, this episode provides essential knowledge about the future of supply chain security and container hardening. Don't miss this comprehensive exploration of how organizations can build and maintain secure infrastructure in today's rapidly evolving technology landscape.
     publication_date: "2025-02-14T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E03.mp4"
+    link: "https://vpetersson.com/podcast/S02E03.html"
     episode: 3
     season: 2
     episode_type: "full"
@@ -569,6 +581,7 @@ episodes:
       Join host Viktor Petersson as he sits down with Marc Pous of Balena to explore the ever-evolving world of IoT, from remote management and fleet updates to security legislation and software bills of materials (SBOMs). Marc reveals how Balena pioneered container-based deployments on devices like Raspberry Pi, explains why over-the-air (OTA) updates are critical for any hardware project, and offers insights into upcoming regulations such as the Cyber Resilience Act (CRA). Discover why IoT is quickly becoming "just connected products," how businesses can adapt to this new era, and why it's time to rethink everything from SD cards to DevOps workflows. Whether you're an IoT veteran or curious about the future of connected tech, this episode offers a deep dive into managing devices at scale and keeping them secure.
     publication_date: "2025-02-28T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E04.mp4"
+    link: "https://vpetersson.com/podcast/S02E04.html"
     episode: 4
     season: 2
     episode_type: "full"
@@ -587,6 +600,7 @@ episodes:
       Whether you're a security professional looking to enhance your organization's physical defenses, an IT manager concerned about holistic security approaches, or simply fascinated by the world of security testing, this episode offers invaluable knowledge about the realities of physical security in today's complex threat landscape. Join Viktor and Warren for this eye-opening discussion that will forever change how you view the security of physical spaces around you.
     publication_date: "2025-03-14T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E05.mp4"
+    link: "https://vpetersson.com/podcast/S02E05.html"
     episode: 5
     season: 2
     episode_type: "full"
@@ -607,6 +621,7 @@ episodes:
       Whether you're in cloud infrastructure, policy, or just curious about how Europe can chart its own course, this one's packed with insight.
     publication_date: "2025-03-28T00:15:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E06.mp4"
+    link: "https://vpetersson.com/podcast/S02E06.html"
     episode: 6
     season: 2
     episode_type: "full"
@@ -629,6 +644,7 @@ episodes:
       Whether you're working on developer tooling, building remote teams, or thinking about the role of AI in engineering workflows, this episode offers a grounded and technical perspective.
     publication_date: "2025-04-11T00:15:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E07.mp4"
+    link: "https://vpetersson.com/podcast/S02E07.html"
     episode: 7
     season: 2
     episode_type: "full"
@@ -645,6 +661,7 @@ episodes:
       Whether you're a startup founder, CTO, or building your first technical team, this episode is packed with insights from someone who has done it at every stage.
     publication_date: "2025-04-23T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E08.mp4"
+    link: "https://vpetersson.com/podcast/S02E08.html"
     episode: 8
     season: 2
     episode_type: "full"
@@ -679,6 +696,7 @@ episodes:
       This episode is essential listening for Web3 builders, blockchain skeptics, and anyone looking for a clear-eyed take on what it really takes to scale decentralized technologies beyond prototypes.
     publication_date: "2025-05-22T00:14:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E10.mp4"
+    link: "https://vpetersson.com/podcast/S02E10.html"
     episode: 10
     season: 2
     episode_type: "full"
@@ -695,6 +713,7 @@ episodes:
       This is a must-listen for engineering leaders, remote managers, and anyone serious about scaling remote teams.
     publication_date: "2025-06-04T00:14:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E11.mp4"
+    link: "https://vpetersson.com/podcast/S02E11.html"
     episode: 11
     season: 2
     episode_type: "full"
@@ -709,6 +728,7 @@ episodes:
       If you're into Linux, open hardware, or building products that last, this one's for you.
     publication_date: "2025-06-18T00:00:00"
     asset_url: "https://podcast.nerdingoutwithviktor.com/S02E12.mp4"
+    link: "https://vpetersson.com/podcast/S02E12.html"
     episode: 12
     season: 2
     episode_type: "full"
