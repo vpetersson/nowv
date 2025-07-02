@@ -736,3 +736,21 @@ episodes:
       - url: "https://vpetersson.com/transcript/S02E12.json"
         type: "application/json"
         language: "en-us"
+  - title: "Rethinking Startups: Inside the Venture Studio Model with Thorbjørn Rønje"
+    description: |
+      In this episode, Viktor Petersson sits down with Thorbjørn Rønje, founder of Bifrost Studios, to unpack the venture studio model and why he believes it’s a smarter, faster way to build startups.
+
+      Thorbjørn explains how Bifrost applies a playbook-driven approach to validate product ideas quickly, reduce risk, and bring businesses to life without wasting time or capital. He shares how they’ve used frameworks like Purple Ocean and Apollo to launch companies such as Scalar Finance, and why separating the early build team from the long-term operators makes their model scalable.
+
+      They also explore how this model applies to acquiring legacy businesses, turning them around with tech and brand upgrades. If you're thinking about startups, product-market fit, or the future of micro private equity, this one is worth your time.
+
+    publication_date: "2025-07-02T00:00:00Z"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S02E13.mp4"
+    link: "https://vpetersson.com/podcast/S02E13.html"
+    episode: 13
+    season: 2
+    episode_type: "full"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/S02E13.json"
+        type: "application/json"
+        language: "en-us"
