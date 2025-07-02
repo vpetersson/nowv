@@ -49,7 +49,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E01.json"
+      - url: "https://vpetersson.com/transcript/s01e01.json"
         type: "application/json"
         language: "en-us"
   - title: "Nerding out about Prometheus and observability with Julius Volz, PromLabs/Prometheus"
@@ -66,7 +66,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E02.json"
+      - url: "https://vpetersson.com/transcript/s01e02.json"
         type: "application/json"
         language: "en-us"
   - title: "Nerding out about Nix and NixOS with Jon Seager, Canonical"
@@ -90,7 +90,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E03.json"
+      - url: "https://vpetersson.com/transcript/s01e03.json"
         type: "application/json"
         language: "en-us"
   - title: "Exploring the C2PA Standard with Dom Guinard from Digimarc"
@@ -123,7 +123,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E04.json"
+      - url: "https://vpetersson.com/transcript/s01e04.json"
         type: "application/json"
         language: "en-us"
   - title: "A Global Mission to Connect: Unveiling Giga's Journey with Chris Fabian from Giga"
@@ -138,7 +138,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E05.json"
+      - url: "https://vpetersson.com/transcript/s01e05.json"
         type: "application/json"
         language: "en-us"
   - title: "The Future of 5G and 4G: A Deep Dive with Guillaume Belanger"
@@ -151,7 +151,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E06.json"
+      - url: "https://vpetersson.com/transcript/s01e06.json"
         type: "application/json"
         language: "en-us"
   - title: "coreboot Uncovered: BIOS Security, Supply Chain, and Vulnerabilities with Matt DeVillier and David Hendricks"
@@ -175,7 +175,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E07.json"
+      - url: "https://vpetersson.com/transcript/s01e07.json"
         type: "application/json"
         language: "en-us"
   - title: "The Future of Personal AI and Privacy: A Deep Dive with Kin Co-Founder Simon Westh Henriksen"
@@ -192,7 +192,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E08.json"
+      - url: "https://vpetersson.com/transcript/s01e08.json"
         type: "application/json"
         language: "en-us"
   - title: "Mastering OpenSSF Scorecards & SBOMs with Chris Swan"
@@ -207,7 +207,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E09.json"
+      - url: "https://vpetersson.com/transcript/s01e09.json"
         type: "application/json"
         language: "en-us"
   - title: "Revolutionizing Firmware Updates in Linux: A Deep Dive with Experts"
@@ -222,7 +222,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E10.json"
+      - url: "https://vpetersson.com/transcript/s01e10.json"
         type: "application/json"
         language: "en-us"
   - title: "Demystifying eBPF with Liz Rice: A Deep Dive into Kernel Programming and Security"
@@ -239,7 +239,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E11.json"
+      - url: "https://vpetersson.com/transcript/s01e11.json"
         type: "application/json"
         language: "en-us"
   - title: "Transforming Tech with Eben Upton: Exploring Raspberry Pi's Global Impact from Education to Industry"
@@ -252,7 +252,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E12.json"
+      - url: "https://vpetersson.com/transcript/s01e12.json"
         type: "application/json"
         language: "en-us"
   - title: "Exploring the Depths of Linux and Open Source Innovation with Mark Shuttleworth"
@@ -269,7 +269,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E13.json"
+      - url: "https://vpetersson.com/transcript/s01e13.json"
         type: "application/json"
         language: "en-us"
   - title: "Unlocking Firmware Secrets with Christian Walter: BIOS Vulnerabilities & Security Insights"
@@ -286,7 +286,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E14.json"
+      - url: "https://vpetersson.com/transcript/s01e14.json"
         type: "application/json"
         language: "en-us"
   - title: "Past, Present, and Future of Computing with Bryan Cantrill, CTO of Oxide Computer Company"
@@ -303,7 +303,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E15.json"
+      - url: "https://vpetersson.com/transcript/s01e15.json"
         type: "application/json"
         language: "en-us"
   - title: "SBOMs and Cybersecurity: A Deep Dive with Allan Friedman"
@@ -322,7 +322,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E16.json"
+      - url: "https://vpetersson.com/transcript/s01e16.json"
         type: "application/json"
         language: "en-us"
   - title: "Daniel Stenberg on Curl's Journey: From C64 Demos to Internet Transfers"
@@ -335,7 +335,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E17.json"
+      - url: "https://vpetersson.com/transcript/s01e17.json"
         type: "application/json"
         language: "en-us"
   - title: "Exploring the Future of AI: Luke Marsden Unveils Helix and the Open Source Revolution"
@@ -352,7 +352,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E18.json"
+      - url: "https://vpetersson.com/transcript/s01e18.json"
         type: "application/json"
         language: "en-us"
   - title: "Unpacking Docker's Journey: Justin Cormack on DevOps, Containerization, and the Future of Wasm"
@@ -369,7 +369,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E19.json"
+      - url: "https://vpetersson.com/transcript/s01e19.json"
         type: "application/json"
         language: "en-us"
   - title: "Uncovering Firmware Security: A Deep Dive with Binarly's Philipp Deppenwiese"
@@ -386,7 +386,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E20.json"
+      - url: "https://vpetersson.com/transcript/s01e20.json"
         type: "application/json"
         language: "en-us"
   - title: "RFID Hacking with Iceman: Exploring the Intricacies RFID Security"
@@ -415,7 +415,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E21.json"
+      - url: "https://vpetersson.com/transcript/s01e21.json"
         type: "application/json"
         language: "en-us"
   - title: "SBOMs, CycloneDX, and Software Security with Steve Springett"
@@ -445,7 +445,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E22.json"
+      - url: "https://vpetersson.com/transcript/s01e22.json"
         type: "application/json"
         language: "en-us"
   - title: "From Passwords to Passkeys: Exploring the Future of Authentication with Massi Gori"
@@ -468,7 +468,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E23.json"
+      - url: "https://vpetersson.com/transcript/s01e23.json"
         type: "application/json"
         language: "en-us"
   - title: "Hacking airplanes, ships and IoT devices with Ken Munro"
@@ -493,7 +493,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E24.json"
+      - url: "https://vpetersson.com/transcript/s01e24.json"
         type: "application/json"
         language: "en-us"
   - title: "All things ZFS and FreeBSD with Allan Jude"
@@ -514,7 +514,7 @@ episodes:
     season: 1
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S01E25.json"
+      - url: "https://vpetersson.com/transcript/s01e25.json"
         type: "application/json"
         language: "en-us"
   - title: "A deep dive into the SBOM format SPDX with Kate Stewart and Gary O'Neall"
@@ -533,7 +533,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E01.json"
+      - url: "https://vpetersson.com/transcript/s02e01.json"
         type: "application/json"
         language: "en-us"
   - title: "Pentesting 101: Hacking Legally with Warren Houghton"
@@ -552,7 +552,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E02.json"
+      - url: "https://vpetersson.com/transcript/s02e02.json"
         type: "application/json"
         language: "en-us"
   - title: "Dustin Kirkland on Chainguard, Zero-CVE Containers, and Supply Chain Security"
@@ -573,7 +573,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E03.json"
+      - url: "https://vpetersson.com/transcript/s02e03.json"
         type: "application/json"
         language: "en-us"
   - title: "Balena, IoT Security, and the Future of Connected Devices"
@@ -586,7 +586,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E04.json"
+      - url: "https://vpetersson.com/transcript/s02e04.json"
         type: "application/json"
         language: "en-us"
   - title: "Physical Pen Testing Secrets: Covert Building Infiltration Explained"
@@ -605,7 +605,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E05.json"
+      - url: "https://vpetersson.com/transcript/s02e05.json"
         type: "application/json"
         language: "en-us"
   - title: "Europe's Battle for Tech Sovereignty: Why OpenStack Matters"
@@ -626,7 +626,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E06.json"
+      - url: "https://vpetersson.com/transcript/s02e06.json"
         type: "application/json"
         language: "en-us"
   - title: "Reimagining CI/CD and Engineering Culture at Scale with Vlad A. Ionescu from Earthly"
@@ -649,7 +649,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E07.json"
+      - url: "https://vpetersson.com/transcript/s02e07.json"
         type: "application/json"
         language: "en-us"
   - title: "Startup Founder Lessons on Scaling Teams, Systems, and Culture with Kevin Henrikson"
@@ -666,7 +666,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E08.json"
+      - url: "https://vpetersson.com/transcript/s02e08.json"
         type: "application/json"
         language: "en-us"
   - title: "Inside the Yocto Project's Evolving Tooling: SBOMs, SPDX 3.0, and Secure Embedded Systems"
@@ -684,7 +684,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E09.json"
+      - url: "https://vpetersson.com/transcript/s02e09.json"
         type: "application/json"
         language: "en-us"
   - title: "Why Web3, Crypto, and Blockchain Still Struggle in the Real World"
@@ -701,7 +701,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E10.json"
+      - url: "https://vpetersson.com/transcript/s02e10.json"
         type: "application/json"
         language: "en-us"
   - title: "The Systems Behind Managing High-Performing Remote Teams with Jon Seager"
@@ -718,7 +718,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E11.json"
+      - url: "https://vpetersson.com/transcript/s02e11.json"
         type: "application/json"
         language: "en-us"
   - title: "Inside System76: Building Open Hardware and a Linux-First Future"
@@ -733,7 +733,7 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E12.json"
+      - url: "https://vpetersson.com/transcript/s02e12.json"
         type: "application/json"
         language: "en-us"
   - title: "Rethinking Startups: Inside the Venture Studio Model with Thorbjørn Rønje"
@@ -751,6 +751,6 @@ episodes:
     season: 2
     episode_type: "full"
     transcripts:
-      - url: "https://vpetersson.com/transcript/S02E13.json"
+      - url: "https://vpetersson.com/transcript/s02e13.json"
         type: "application/json"
         language: "en-us"
