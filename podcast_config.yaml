@@ -788,3 +788,22 @@ episodes:
       - url: "https://vpetersson.com/transcript/s02e15.json"
         type: "application/json"
         language: "en-us"
+  - title: "Lessons in Building Niche Hardware and Networks with Planet Computers' Marcus Taylor"
+    description: |
+      In this episode of Nerding Out with Viktor, host Viktor Petersson sits down with Marcus Taylor, co-founder at Planet Computers and veteran of IBM, Logica, and the GSM Association. Marcus brings decades of experience across telecom, hardware, and secure systems.
+
+      The conversation traces his early work on natural language systems at IBM, his role in pioneering mobile commerce and ticketless travel in the 1990s, and his time advancing telco standards at the GSM Association. Taylor also shares how Erlang became the backbone of resilient systems powering WhatsApp, financial exchanges, and mission-critical infrastructure.
+
+      The episode dives into the creation of Planet Computers smartphones - niche, keyboard-first devices designed for journalists, engineers, and security professionals. Marcus discusses their unique multi-boot Android/Linux capability, industrial use cases, and how the company is expanding into network appliances and Industry 4.0 solutions.
+
+      For builders and product teams, this is a look at why specialized devices and resilient networks still matter in a consumer-driven world.
+    publication_date: "2025-09-03T10:14:00Z"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S02E16.mp4"
+    link: "https://vpetersson.com/podcast/S02E16.html"
+    episode: 16
+    season: 2
+    episode_type: "full"
+    transcripts:
+      - url: "https://vpetersson.com/transcript/s02e16.json"
+        type: "application/json"
+        language: "en-us"
