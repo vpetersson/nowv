@@ -982,3 +982,17 @@ episodes:
       - url: "https://vpetersson.com/transcript/s03e04.json"
         type: "application/json"
         language: "en-us"
+
+  - title: "Leadership Coaching for Founders: Burnout, Habits, and Building Clarity with Ed Ley"
+    description: |
+      In this episode of Nerding Out with Viktor, host Viktor Petersson sits down with Ed Ley, a leadership coach, author, former gym owner, and two-time TEDx speaker, to unpack why capable leaders get stuck even when they already know what they should be doing. Most leadership advice assumes the problem is information, but the gap between knowing and doing rarely closes by being told the right thing again.
+
+      Ed's route into this work started in fitness, where results are hard to hide, and moved through neuroscience, habit change, and years spent around both high-performance sport and business. The conversation traces how he came to treat behavior as a recipe that can be mapped rather than a plan that can be prescribed, and why the brain is better understood as a survival machine reacting to threat and uncertainty than as a rational one waiting for a destination.
+
+      The episode reframes burnout as a design problem rather than a workload one. Viktor and Ed cover the bungee cord effect of becoming the source of certainty for everyone around you, the predictions that sit underneath micromanagement, temporal discounting and the cost of inaction, and why bottlenecks in a company are solved by changing the architecture rather than asking the bottleneck to work harder.
+    publication_date: "2026-07-29T08:00:00Z"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S03E05.mp4"
+    link: "https://vpetersson.com/podcast/s03e05/"
+    episode: 5
+    season: 3
+    episode_type: "full"
