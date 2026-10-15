@@ -123,23 +123,19 @@ jobs:
             fi
           done
 
-      - name: Install mc
-        run: |
-          wget -q https://dl.min.io/client/mc/release/linux-amd64/mc
-          chmod +x mc
-
-      - name: Set up mc
-        env:
-          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
-          R2_KEY_ID: ${{ secrets.R2_KEY_ID }}
-          R2_KEY_SECRET: ${{ secrets.R2_KEY_SECRET }}
-        run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
-
       - name: Copy converted MP3s
+        env: &r2-env
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_KEY_SECRET }}
+          AWS_DEFAULT_REGION: auto
+          AWS_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT }}
+          # R2 rejects the default CRC checksums newer AWS CLI releases send.
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
         run: |
           for file in *.mp3; do
             if [ -f "$file" ]; then
-              ./mc cp "$file" r2-nowv/${R2_BUCKET}/
+              aws s3 cp "$file" "s3://${R2_BUCKET}/"
             fi
           done
 
@@ -152,20 +148,10 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
 
-      - name: Install mc
-        run: |
-          wget -q https://dl.min.io/client/mc/release/linux-amd64/mc
-          chmod +x mc
-
-      - name: Set up mc
-        env:
-          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
-          R2_KEY_ID: ${{ secrets.R2_KEY_ID }}
-          R2_KEY_SECRET: ${{ secrets.R2_KEY_SECRET }}
-        run: ./mc alias set r2-nowv ${R2_ENDPOINT} ${R2_KEY_ID} ${R2_KEY_SECRET}
-
       - name: Copy podcast feed
-        run: ./mc cp podcast_feed.xml/podcast_feed.xml r2-nowv/${R2_BUCKET}/
+        env: *r2-env
+        run: aws s3 cp podcast_feed.xml/podcast_feed.xml "s3://${R2_BUCKET}/"
 
       - name: Copy audio podcast
-        run: ./mc cp podcast_feed_audio.xml/podcast_feed_audio.xml r2-nowv/${R2_BUCKET}/
+        env: *r2-env
+        run: aws s3 cp podcast_feed_audio.xml/podcast_feed_audio.xml "s3://${R2_BUCKET}/"
