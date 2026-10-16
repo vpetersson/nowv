@@ -27,6 +27,6 @@ There are no local build or test commands. Feed generation runs in CI via the `v
 
 - Numbering resets per season (`season: 3, episode: 1`)
 - Asset URL pattern: `https://podcast.nerdingoutwithviktor.com/S{season:02d}E{episode:02d}.mp4`
-- Episode link: `https://vpetersson.com/podcast/S{season:02d}E{episode:02d}.html`
+- Episode link: `https://vpetersson.com/podcast/s{season:02d}e{episode:02d}/` (lowercase, trailing slash: the canonical page; the `S..E...html` and `/S..E../` forms are only redirect aliases)
 - Transcript URL: `https://vpetersson.com/transcript/s{season:02d}e{episode:02d}.json` (lowercase)
 - Description style: 3rd person, present tense, ~150-200 words, 3-4 paragraphs (see `.prompts/description.prompt`)
