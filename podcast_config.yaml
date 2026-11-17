@@ -1009,3 +1009,16 @@ episodes:
     episode: 6
     season: 3
     episode_type: "full"
+  - title: "AI Code Review and the Age of Autonomy with James Governor"
+    description: |
+      In this episode of Nerding Out with Viktor, host Viktor Petersson sits down with James Governor, co-founder of [RedMonk](https://redmonk.com/), the analyst firm focused on developer-led technology adoption, to unpack why AI code review is moving from experiment to default. In 2026, organizations started saying they would no longer have humans review all their code, and that shift raises hard questions about liability, open source and security.
+
+      James has tracked every major shift from open source and AWS to DevOps and cloud native, and frames them all as a story about developers no longer asking for permission. He explains why AI is the first wave that caught even RedMonk off guard, and why most code review will be done by other agents as banks and fintechs race to keep up.
+
+      Viktor and James also cover who is accountable under the Cyber Resilience Act when no human has read the code, why running software has always been harder than building it, the SaaSpocalypse, and whether the AI bubble ends in carnage. Agents will write and review more of your code no matter what. For founders and engineering teams, the real question is how to set up verification, audit trails and accountability around automated code review before the rules settle.
+    publication_date: "2026-11-17T08:00:00Z"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S03E07.mp4"
+    link: "https://vpetersson.com/podcast/s03e07/"
+    episode: 7
+    season: 3
+    episode_type: "full"
