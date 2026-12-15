@@ -1022,3 +1022,16 @@ episodes:
     episode: 7
     season: 3
     episode_type: "full"
+  - title: "Threat Modeling Meets SBOMs with Steve Springett & Jonny Tyers"
+    description: |
+      Viktor Petersson is joined by Steve Springett, creator of CycloneDX and Dependency-Track, and Jonny Tyers, founder of Threatplane, to explore how threat modeling and SBOMs together can bring context to vulnerability triage.
+
+      No team can manually triage every CVE, and a CVSS score alone says nothing about where a vulnerability sits or what it can reach. Jonny walks through threat modeling fundamentals, from data flow diagrams to STRIDE and attack trees, while Steve explains how CycloneDX 2.0 adds threats, risk, blueprints and behaviors so an SBOM can be linked to a threat model.
+
+      The conversation also covers why VEX alone falls short of the evidence buyers now expect, how behavior baselines give blue teams something to act on, and what CycloneDX 2.0 means for teams preparing for it.
+    publication_date: "2026-12-15T08:00:00Z"
+    asset_url: "https://podcast.nerdingoutwithviktor.com/S03E08.mp4"
+    link: "https://vpetersson.com/podcast/s03e08/"
+    episode: 8
+    season: 3
+    episode_type: "full"
